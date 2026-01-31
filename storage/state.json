@@ -1,0 +1,7417 @@
+{
+  "updated_at": "2026-01-31T19:02:28.328462",
+  "wallet": {
+    "mode": "BINANCE_TESTNET",
+    "balances": [
+      {
+        "asset": "\u8fd9\u662f\u6d4b\u8bd5\u5e01",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "456",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "BNB",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "BTC",
+        "free": 0.99986,
+        "locked": 0.0,
+        "total": 0.99986
+      },
+      {
+        "asset": "USDT",
+        "free": 10009.9350403,
+        "locked": 0.0,
+        "total": 10009.9350403
+      },
+      {
+        "asset": "ETH",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "LTC",
+        "free": 6.0,
+        "locked": 0.0,
+        "total": 6.0
+      },
+      {
+        "asset": "TRX",
+        "free": 1688.0,
+        "locked": 0.0,
+        "total": 1688.0
+      },
+      {
+        "asset": "XRP",
+        "free": 222.0,
+        "locked": 0.0,
+        "total": 222.0
+      },
+      {
+        "asset": "NEO",
+        "free": 124.0,
+        "locked": 0.0,
+        "total": 124.0
+      },
+      {
+        "asset": "QTUM",
+        "free": 338.0,
+        "locked": 0.0,
+        "total": 338.0
+      },
+      {
+        "asset": "GAS",
+        "free": 232.0,
+        "locked": 0.0,
+        "total": 232.0
+      },
+      {
+        "asset": "LRC",
+        "free": 9251.0,
+        "locked": 0.0,
+        "total": 9251.0
+      },
+      {
+        "asset": "KNC",
+        "free": 2033.0,
+        "locked": 0.0,
+        "total": 2033.0
+      },
+      {
+        "asset": "IOTA",
+        "free": 4566.0,
+        "locked": 0.0,
+        "total": 4566.0
+      },
+      {
+        "asset": "LINK",
+        "free": 36.0,
+        "locked": 0.0,
+        "total": 36.0
+      },
+      {
+        "asset": "XVG",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "MTL",
+        "free": 1256.0,
+        "locked": 0.0,
+        "total": 1256.0
+      },
+      {
+        "asset": "ETC",
+        "free": 38.0,
+        "locked": 0.0,
+        "total": 38.0
+      },
+      {
+        "asset": "ZEC",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "DASH",
+        "free": 11.0,
+        "locked": 0.0,
+        "total": 11.0
+      },
+      {
+        "asset": "REQ",
+        "free": 4642.0,
+        "locked": 0.0,
+        "total": 4642.0
+      },
+      {
+        "asset": "STORJ",
+        "free": 3544.0,
+        "locked": 0.0,
+        "total": 3544.0
+      },
+      {
+        "asset": "BAT",
+        "free": 2246.0,
+        "locked": 0.0,
+        "total": 2246.0
+      },
+      {
+        "asset": "LSK",
+        "free": 2403.0,
+        "locked": 0.0,
+        "total": 2403.0
+      },
+      {
+        "asset": "MANA",
+        "free": 3463.0,
+        "locked": 0.0,
+        "total": 3463.0
+      },
+      {
+        "asset": "ADX",
+        "free": 4586.0,
+        "locked": 0.0,
+        "total": 4586.0
+      },
+      {
+        "asset": "ADA",
+        "free": 1218.0,
+        "locked": 0.0,
+        "total": 1218.0
+      },
+      {
+        "asset": "XLM",
+        "free": 2108.0,
+        "locked": 0.0,
+        "total": 2108.0
+      },
+      {
+        "asset": "ICX",
+        "free": 8386.0,
+        "locked": 0.0,
+        "total": 8386.0
+      },
+      {
+        "asset": "RLC",
+        "free": 701.0,
+        "locked": 0.0,
+        "total": 701.0
+      },
+      {
+        "asset": "PIVX",
+        "free": 3659.0,
+        "locked": 0.0,
+        "total": 3659.0
+      },
+      {
+        "asset": "STEEM",
+        "free": 6620.0,
+        "locked": 0.0,
+        "total": 6620.0
+      },
+      {
+        "asset": "ZIL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ONT",
+        "free": 7552.0,
+        "locked": 0.0,
+        "total": 7552.0
+      },
+      {
+        "asset": "WAN",
+        "free": 6408.0,
+        "locked": 0.0,
+        "total": 6408.0
+      },
+      {
+        "asset": "SYS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TUSD",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "ZEN",
+        "free": 53.0,
+        "locked": 0.0,
+        "total": 53.0
+      },
+      {
+        "asset": "THETA",
+        "free": 1612.0,
+        "locked": 0.0,
+        "total": 1612.0
+      },
+      {
+        "asset": "IOTX",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SC",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ARDR",
+        "free": 7895.0,
+        "locked": 0.0,
+        "total": 7895.0
+      },
+      {
+        "asset": "HOT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "VET",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "USDC",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "ONG",
+        "free": 5479.0,
+        "locked": 0.0,
+        "total": 5479.0
+      },
+      {
+        "asset": "ZRX",
+        "free": 3431.0,
+        "locked": 0.0,
+        "total": 3431.0
+      },
+      {
+        "asset": "FET",
+        "free": 1733.0,
+        "locked": 0.0,
+        "total": 1733.0
+      },
+      {
+        "asset": "IOST",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "CELR",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ENJ",
+        "free": 15588.0,
+        "locked": 0.0,
+        "total": 15588.0
+      },
+      {
+        "asset": "ATOM",
+        "free": 207.0,
+        "locked": 0.0,
+        "total": 207.0
+      },
+      {
+        "asset": "PHB",
+        "free": 1706.0,
+        "locked": 0.0,
+        "total": 1706.0
+      },
+      {
+        "asset": "TFUEL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ONE",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ALGO",
+        "free": 3597.0,
+        "locked": 0.0,
+        "total": 3597.0
+      },
+      {
+        "asset": "DOGE",
+        "free": 3383.0,
+        "locked": 0.0,
+        "total": 3383.0
+      },
+      {
+        "asset": "DUSK",
+        "free": 8790.0,
+        "locked": 0.0,
+        "total": 8790.0
+      },
+      {
+        "asset": "ANKR",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "WIN",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "COS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "DENT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "FUN",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "CVC",
+        "free": 10619.0,
+        "locked": 0.0,
+        "total": 10619.0
+      },
+      {
+        "asset": "CHZ",
+        "free": 11569.0,
+        "locked": 0.0,
+        "total": 11569.0
+      },
+      {
+        "asset": "BAND",
+        "free": 1391.0,
+        "locked": 0.0,
+        "total": 1391.0
+      },
+      {
+        "asset": "XTZ",
+        "free": 868.0,
+        "locked": 0.0,
+        "total": 868.0
+      },
+      {
+        "asset": "RVN",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "HBAR",
+        "free": 3989.0,
+        "locked": 0.0,
+        "total": 3989.0
+      },
+      {
+        "asset": "NKN",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "STX",
+        "free": 1392.0,
+        "locked": 0.0,
+        "total": 1392.0
+      },
+      {
+        "asset": "KAVA",
+        "free": 5719.0,
+        "locked": 0.0,
+        "total": 5719.0
+      },
+      {
+        "asset": "ARPA",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BCH",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "FTT",
+        "free": 928.0,
+        "locked": 0.0,
+        "total": 928.0
+      },
+      {
+        "asset": "TRY",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "EUR",
+        "free": 427.0,
+        "locked": 0.0,
+        "total": 427.0
+      },
+      {
+        "asset": "OGN",
+        "free": 15295.0,
+        "locked": 0.0,
+        "total": 15295.0
+      },
+      {
+        "asset": "BNT",
+        "free": 1152.0,
+        "locked": 0.0,
+        "total": 1152.0
+      },
+      {
+        "asset": "MBL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "COTI",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ZAR",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "DATA",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SOL",
+        "free": 3.0,
+        "locked": 0.0,
+        "total": 3.0
+      },
+      {
+        "asset": "CTSI",
+        "free": 13774.0,
+        "locked": 0.0,
+        "total": 13774.0
+      },
+      {
+        "asset": "HIVE",
+        "free": 4791.0,
+        "locked": 0.0,
+        "total": 4791.0
+      },
+      {
+        "asset": "CHR",
+        "free": 10978.0,
+        "locked": 0.0,
+        "total": 10978.0
+      },
+      {
+        "asset": "MDT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "UAH",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "COMP",
+        "free": 18.0,
+        "locked": 0.0,
+        "total": 18.0
+      },
+      {
+        "asset": "SXP",
+        "free": 7148.0,
+        "locked": 0.0,
+        "total": 7148.0
+      },
+      {
+        "asset": "SNX",
+        "free": 989.0,
+        "locked": 0.0,
+        "total": 989.0
+      },
+      {
+        "asset": "VTHO",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "DGB",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "RUNE",
+        "free": 847.0,
+        "locked": 0.0,
+        "total": 847.0
+      },
+      {
+        "asset": "DCR",
+        "free": 28.0,
+        "locked": 0.0,
+        "total": 28.0
+      },
+      {
+        "asset": "AVA",
+        "free": 1503.0,
+        "locked": 0.0,
+        "total": 1503.0
+      },
+      {
+        "asset": "YFI",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "DAI",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "JST",
+        "free": 11767.0,
+        "locked": 0.0,
+        "total": 11767.0
+      },
+      {
+        "asset": "CRV",
+        "free": 1204.0,
+        "locked": 0.0,
+        "total": 1204.0
+      },
+      {
+        "asset": "SAND",
+        "free": 4052.0,
+        "locked": 0.0,
+        "total": 4052.0
+      },
+      {
+        "asset": "NMR",
+        "free": 49.0,
+        "locked": 0.0,
+        "total": 49.0
+      },
+      {
+        "asset": "DOT",
+        "free": 229.0,
+        "locked": 0.0,
+        "total": 229.0
+      },
+      {
+        "asset": "LUNA",
+        "free": 5319.0,
+        "locked": 0.0,
+        "total": 5319.0
+      },
+      {
+        "asset": "RSR",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "PAXG",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "TRB",
+        "free": 22.0,
+        "locked": 0.0,
+        "total": 22.0
+      },
+      {
+        "asset": "WBTC",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "SUSHI",
+        "free": 1465.0,
+        "locked": 0.0,
+        "total": 1465.0
+      },
+      {
+        "asset": "KSM",
+        "free": 60.0,
+        "locked": 0.0,
+        "total": 60.0
+      },
+      {
+        "asset": "EGLD",
+        "free": 77.0,
+        "locked": 0.0,
+        "total": 77.0
+      },
+      {
+        "asset": "DIA",
+        "free": 1568.0,
+        "locked": 0.0,
+        "total": 1568.0
+      },
+      {
+        "asset": "FIO",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "UMA",
+        "free": 637.0,
+        "locked": 0.0,
+        "total": 637.0
+      },
+      {
+        "asset": "BEL",
+        "free": 3471.0,
+        "locked": 0.0,
+        "total": 3471.0
+      },
+      {
+        "asset": "UNI",
+        "free": 85.0,
+        "locked": 0.0,
+        "total": 85.0
+      },
+      {
+        "asset": "OXT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SUN",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AVAX",
+        "free": 34.0,
+        "locked": 0.0,
+        "total": 34.0
+      },
+      {
+        "asset": "SCRT",
+        "free": 4465.0,
+        "locked": 0.0,
+        "total": 4465.0
+      },
+      {
+        "asset": "CAKE",
+        "free": 256.0,
+        "locked": 0.0,
+        "total": 256.0
+      },
+      {
+        "asset": "UTK",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "XVS",
+        "free": 108.0,
+        "locked": 0.0,
+        "total": 108.0
+      },
+      {
+        "asset": "BRL",
+        "free": 97.0,
+        "locked": 0.0,
+        "total": 97.0
+      },
+      {
+        "asset": "AAVE",
+        "free": 2.0,
+        "locked": 0.0,
+        "total": 2.0
+      },
+      {
+        "asset": "NEAR",
+        "free": 285.0,
+        "locked": 0.0,
+        "total": 285.0
+      },
+      {
+        "asset": "FIL",
+        "free": 321.0,
+        "locked": 0.0,
+        "total": 321.0
+      },
+      {
+        "asset": "INJ",
+        "free": 93.0,
+        "locked": 0.0,
+        "total": 93.0
+      },
+      {
+        "asset": "AUDIO",
+        "free": 15867.0,
+        "locked": 0.0,
+        "total": 15867.0
+      },
+      {
+        "asset": "CTK",
+        "free": 1617.0,
+        "locked": 0.0,
+        "total": 1617.0
+      },
+      {
+        "asset": "AXS",
+        "free": 517.0,
+        "locked": 0.0,
+        "total": 517.0
+      },
+      {
+        "asset": "SLP",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "STRAX",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ROSE",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SKL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "GLM",
+        "free": 1906.0,
+        "locked": 0.0,
+        "total": 1906.0
+      },
+      {
+        "asset": "GRT",
+        "free": 12146.0,
+        "locked": 0.0,
+        "total": 12146.0
+      },
+      {
+        "asset": "JUV",
+        "free": 674.0,
+        "locked": 0.0,
+        "total": 674.0
+      },
+      {
+        "asset": "PSG",
+        "free": 572.0,
+        "locked": 0.0,
+        "total": 572.0
+      },
+      {
+        "asset": "1INCH",
+        "free": 3130.0,
+        "locked": 0.0,
+        "total": 3130.0
+      },
+      {
+        "asset": "OG",
+        "free": 112.0,
+        "locked": 0.0,
+        "total": 112.0
+      },
+      {
+        "asset": "ATM",
+        "free": 518.0,
+        "locked": 0.0,
+        "total": 518.0
+      },
+      {
+        "asset": "ASR",
+        "free": 329.0,
+        "locked": 0.0,
+        "total": 329.0
+      },
+      {
+        "asset": "CELO",
+        "free": 3889.0,
+        "locked": 0.0,
+        "total": 3889.0
+      },
+      {
+        "asset": "RIF",
+        "free": 13372.0,
+        "locked": 0.0,
+        "total": 13372.0
+      },
+      {
+        "asset": "TRU",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "CKB",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TWT",
+        "free": 539.0,
+        "locked": 0.0,
+        "total": 539.0
+      },
+      {
+        "asset": "SFP",
+        "free": 1416.0,
+        "locked": 0.0,
+        "total": 1416.0
+      },
+      {
+        "asset": "DODO",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ACM",
+        "free": 865.0,
+        "locked": 0.0,
+        "total": 865.0
+      },
+      {
+        "asset": "AUCTION",
+        "free": 89.0,
+        "locked": 0.0,
+        "total": 89.0
+      },
+      {
+        "asset": "PHA",
+        "free": 12284.0,
+        "locked": 0.0,
+        "total": 12284.0
+      },
+      {
+        "asset": "OM",
+        "free": 6093.0,
+        "locked": 0.0,
+        "total": 6093.0
+      },
+      {
+        "asset": "POND",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "DEGO",
+        "free": 940.0,
+        "locked": 0.0,
+        "total": 940.0
+      },
+      {
+        "asset": "ALICE",
+        "free": 2711.0,
+        "locked": 0.0,
+        "total": 2711.0
+      },
+      {
+        "asset": "SUPER",
+        "free": 2189.0,
+        "locked": 0.0,
+        "total": 2189.0
+      },
+      {
+        "asset": "CFX",
+        "free": 6263.0,
+        "locked": 0.0,
+        "total": 6263.0
+      },
+      {
+        "asset": "TKO",
+        "free": 5372.0,
+        "locked": 0.0,
+        "total": 5372.0
+      },
+      {
+        "asset": "PUNDIX",
+        "free": 2007.0,
+        "locked": 0.0,
+        "total": 2007.0
+      },
+      {
+        "asset": "TLM",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BAR",
+        "free": 840.0,
+        "locked": 0.0,
+        "total": 840.0
+      },
+      {
+        "asset": "FORTH",
+        "free": 273.0,
+        "locked": 0.0,
+        "total": 273.0
+      },
+      {
+        "asset": "SHIB",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ICP",
+        "free": 151.0,
+        "locked": 0.0,
+        "total": 151.0
+      },
+      {
+        "asset": "AR",
+        "free": 124.0,
+        "locked": 0.0,
+        "total": 124.0
+      },
+      {
+        "asset": "MASK",
+        "free": 740.0,
+        "locked": 0.0,
+        "total": 740.0
+      },
+      {
+        "asset": "LPT",
+        "free": 150.0,
+        "locked": 0.0,
+        "total": 150.0
+      },
+      {
+        "asset": "ATA",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "GTC",
+        "free": 3356.0,
+        "locked": 0.0,
+        "total": 3356.0
+      },
+      {
+        "asset": "MLN",
+        "free": 97.0,
+        "locked": 0.0,
+        "total": 97.0
+      },
+      {
+        "asset": "DEXE",
+        "free": 143.0,
+        "locked": 0.0,
+        "total": 143.0
+      },
+      {
+        "asset": "C98",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "QNT",
+        "free": 6.0,
+        "locked": 0.0,
+        "total": 6.0
+      },
+      {
+        "asset": "FLOW",
+        "free": 4976.0,
+        "locked": 0.0,
+        "total": 4976.0
+      },
+      {
+        "asset": "MINA",
+        "free": 5749.0,
+        "locked": 0.0,
+        "total": 5749.0
+      },
+      {
+        "asset": "RAY",
+        "free": 415.0,
+        "locked": 0.0,
+        "total": 415.0
+      },
+      {
+        "asset": "FARM",
+        "free": 25.0,
+        "locked": 0.0,
+        "total": 25.0
+      },
+      {
+        "asset": "QUICK",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "MBOX",
+        "free": 14891.0,
+        "locked": 0.0,
+        "total": 14891.0
+      },
+      {
+        "asset": "GHST",
+        "free": 2659.0,
+        "locked": 0.0,
+        "total": 2659.0
+      },
+      {
+        "asset": "WAXP",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "GNO",
+        "free": 3.0,
+        "locked": 0.0,
+        "total": 3.0
+      },
+      {
+        "asset": "XEC",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "DYDX",
+        "free": 2524.0,
+        "locked": 0.0,
+        "total": 2524.0
+      },
+      {
+        "asset": "IDEX",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "USDP",
+        "free": 499.0,
+        "locked": 0.0,
+        "total": 499.0
+      },
+      {
+        "asset": "GALA",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ILV",
+        "free": 80.0,
+        "locked": 0.0,
+        "total": 80.0
+      },
+      {
+        "asset": "YGG",
+        "free": 6943.0,
+        "locked": 0.0,
+        "total": 6943.0
+      },
+      {
+        "asset": "DF",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "FIDA",
+        "free": 13564.0,
+        "locked": 0.0,
+        "total": 13564.0
+      },
+      {
+        "asset": "AGLD",
+        "free": 1666.0,
+        "locked": 0.0,
+        "total": 1666.0
+      },
+      {
+        "asset": "RAD",
+        "free": 1470.0,
+        "locked": 0.0,
+        "total": 1470.0
+      },
+      {
+        "asset": "RARE",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SSV",
+        "free": 115.0,
+        "locked": 0.0,
+        "total": 115.0
+      },
+      {
+        "asset": "LAZIO",
+        "free": 457.0,
+        "locked": 0.0,
+        "total": 457.0
+      },
+      {
+        "asset": "CHESS",
+        "free": 16289.0,
+        "locked": 0.0,
+        "total": 16289.0
+      },
+      {
+        "asset": "MOVR",
+        "free": 185.0,
+        "locked": 0.0,
+        "total": 185.0
+      },
+      {
+        "asset": "CITY",
+        "free": 733.0,
+        "locked": 0.0,
+        "total": 733.0
+      },
+      {
+        "asset": "ENS",
+        "free": 45.0,
+        "locked": 0.0,
+        "total": 45.0
+      },
+      {
+        "asset": "QI",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "PORTO",
+        "free": 445.0,
+        "locked": 0.0,
+        "total": 445.0
+      },
+      {
+        "asset": "POWR",
+        "free": 5312.0,
+        "locked": 0.0,
+        "total": 5312.0
+      },
+      {
+        "asset": "JASMY",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AMP",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "PYR",
+        "free": 969.0,
+        "locked": 0.0,
+        "total": 969.0
+      },
+      {
+        "asset": "ALCX",
+        "free": 64.0,
+        "locked": 0.0,
+        "total": 64.0
+      },
+      {
+        "asset": "SANTOS",
+        "free": 272.0,
+        "locked": 0.0,
+        "total": 272.0
+      },
+      {
+        "asset": "BICO",
+        "free": 10494.0,
+        "locked": 0.0,
+        "total": 10494.0
+      },
+      {
+        "asset": "FLUX",
+        "free": 4383.0,
+        "locked": 0.0,
+        "total": 4383.0
+      },
+      {
+        "asset": "FXS",
+        "free": 804.0,
+        "locked": 0.0,
+        "total": 804.0
+      },
+      {
+        "asset": "HIGH",
+        "free": 2155.0,
+        "locked": 0.0,
+        "total": 2155.0
+      },
+      {
+        "asset": "CVX",
+        "free": 237.0,
+        "locked": 0.0,
+        "total": 237.0
+      },
+      {
+        "asset": "PEOPLE",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SPELL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "JOE",
+        "free": 7140.0,
+        "locked": 0.0,
+        "total": 7140.0
+      },
+      {
+        "asset": "ACH",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "IMX",
+        "free": 1754.0,
+        "locked": 0.0,
+        "total": 1754.0
+      },
+      {
+        "asset": "GLMR",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "API3",
+        "free": 1058.0,
+        "locked": 0.0,
+        "total": 1058.0
+      },
+      {
+        "asset": "BTTC",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ACA",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "XNO",
+        "free": 671.0,
+        "locked": 0.0,
+        "total": 671.0
+      },
+      {
+        "asset": "WOO",
+        "free": 16024.0,
+        "locked": 0.0,
+        "total": 16024.0
+      },
+      {
+        "asset": "ALPINE",
+        "free": 824.0,
+        "locked": 0.0,
+        "total": 824.0
+      },
+      {
+        "asset": "T",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ASTR",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "GMT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "APE",
+        "free": 2251.0,
+        "locked": 0.0,
+        "total": 2251.0
+      },
+      {
+        "asset": "BIFI",
+        "free": 3.0,
+        "locked": 0.0,
+        "total": 3.0
+      },
+      {
+        "asset": "NEXO",
+        "free": 506.0,
+        "locked": 0.0,
+        "total": 506.0
+      },
+      {
+        "asset": "LDO",
+        "free": 776.0,
+        "locked": 0.0,
+        "total": 776.0
+      },
+      {
+        "asset": "OP",
+        "free": 1553.0,
+        "locked": 0.0,
+        "total": 1553.0
+      },
+      {
+        "asset": "STG",
+        "free": 4096.0,
+        "locked": 0.0,
+        "total": 4096.0
+      },
+      {
+        "asset": "LUNC",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "GMX",
+        "free": 57.0,
+        "locked": 0.0,
+        "total": 57.0
+      },
+      {
+        "asset": "POLYX",
+        "free": 8030.0,
+        "locked": 0.0,
+        "total": 8030.0
+      },
+      {
+        "asset": "APT",
+        "free": 260.0,
+        "locked": 0.0,
+        "total": 260.0
+      },
+      {
+        "asset": "PLN",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "OSMO",
+        "free": 8488.0,
+        "locked": 0.0,
+        "total": 8488.0
+      },
+      {
+        "asset": "HFT",
+        "free": 16392.0,
+        "locked": 0.0,
+        "total": 16392.0
+      },
+      {
+        "asset": "HOOK",
+        "free": 12296.0,
+        "locked": 0.0,
+        "total": 12296.0
+      },
+      {
+        "asset": "MAGIC",
+        "free": 4997.0,
+        "locked": 0.0,
+        "total": 4997.0
+      },
+      {
+        "asset": "RPL",
+        "free": 226.0,
+        "locked": 0.0,
+        "total": 226.0
+      },
+      {
+        "asset": "GNS",
+        "free": 440.0,
+        "locked": 0.0,
+        "total": 440.0
+      },
+      {
+        "asset": "SYN",
+        "free": 8349.0,
+        "locked": 0.0,
+        "total": 8349.0
+      },
+      {
+        "asset": "LQTY",
+        "free": 1231.0,
+        "locked": 0.0,
+        "total": 1231.0
+      },
+      {
+        "asset": "USTC",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "PROM",
+        "free": 69.0,
+        "locked": 0.0,
+        "total": 69.0
+      },
+      {
+        "asset": "QKC",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ID",
+        "free": 7055.0,
+        "locked": 0.0,
+        "total": 7055.0
+      },
+      {
+        "asset": "ARB",
+        "free": 2308.0,
+        "locked": 0.0,
+        "total": 2308.0
+      },
+      {
+        "asset": "RDNT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ARS",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "EDU",
+        "free": 3162.0,
+        "locked": 0.0,
+        "total": 3162.0
+      },
+      {
+        "asset": "SUI",
+        "free": 265.0,
+        "locked": 0.0,
+        "total": 265.0
+      },
+      {
+        "asset": "PEPE",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "FLOKI",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "WBETH",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "MAV",
+        "free": 17317.0,
+        "locked": 0.0,
+        "total": 17317.0
+      },
+      {
+        "asset": "PENDLE",
+        "free": 225.0,
+        "locked": 0.0,
+        "total": 225.0
+      },
+      {
+        "asset": "ARKM",
+        "free": 2314.0,
+        "locked": 0.0,
+        "total": 2314.0
+      },
+      {
+        "asset": "WLD",
+        "free": 816.0,
+        "locked": 0.0,
+        "total": 816.0
+      },
+      {
+        "asset": "FDUSD",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "SEI",
+        "free": 3933.0,
+        "locked": 0.0,
+        "total": 3933.0
+      },
+      {
+        "asset": "CYBER",
+        "free": 628.0,
+        "locked": 0.0,
+        "total": 628.0
+      },
+      {
+        "asset": "ARK",
+        "free": 1735.0,
+        "locked": 0.0,
+        "total": 1735.0
+      },
+      {
+        "asset": "IQ",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "NTRN",
+        "free": 17005.0,
+        "locked": 0.0,
+        "total": 17005.0
+      },
+      {
+        "asset": "TIA",
+        "free": 859.0,
+        "locked": 0.0,
+        "total": 859.0
+      },
+      {
+        "asset": "MEME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ORDI",
+        "free": 107.0,
+        "locked": 0.0,
+        "total": 107.0
+      },
+      {
+        "asset": "BEAMX",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "VIC",
+        "free": 5146.0,
+        "locked": 0.0,
+        "total": 5146.0
+      },
+      {
+        "asset": "BLUR",
+        "free": 15410.0,
+        "locked": 0.0,
+        "total": 15410.0
+      },
+      {
+        "asset": "VANRY",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AEUR",
+        "free": 427.0,
+        "locked": 0.0,
+        "total": 427.0
+      },
+      {
+        "asset": "JTO",
+        "free": 1113.0,
+        "locked": 0.0,
+        "total": 1113.0
+      },
+      {
+        "asset": "1000SATS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BONK",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ACE",
+        "free": 1676.0,
+        "locked": 0.0,
+        "total": 1676.0
+      },
+      {
+        "asset": "NFP",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AI",
+        "free": 11667.0,
+        "locked": 0.0,
+        "total": 11667.0
+      },
+      {
+        "asset": "XAI",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "MANTA",
+        "free": 6069.0,
+        "locked": 0.0,
+        "total": 6069.0
+      },
+      {
+        "asset": "ALT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "JUP",
+        "free": 2262.0,
+        "locked": 0.0,
+        "total": 2262.0
+      },
+      {
+        "asset": "PYTH",
+        "free": 7186.0,
+        "locked": 0.0,
+        "total": 7186.0
+      },
+      {
+        "asset": "RONIN",
+        "free": 3469.0,
+        "locked": 0.0,
+        "total": 3469.0
+      },
+      {
+        "asset": "DYM",
+        "free": 6656.0,
+        "locked": 0.0,
+        "total": 6656.0
+      },
+      {
+        "asset": "PIXEL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "STRK",
+        "free": 5592.0,
+        "locked": 0.0,
+        "total": 5592.0
+      },
+      {
+        "asset": "PORTAL",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AXL",
+        "free": 6295.0,
+        "locked": 0.0,
+        "total": 6295.0
+      },
+      {
+        "asset": "WIF",
+        "free": 1239.0,
+        "locked": 0.0,
+        "total": 1239.0
+      },
+      {
+        "asset": "METIS",
+        "free": 91.0,
+        "locked": 0.0,
+        "total": 91.0
+      },
+      {
+        "asset": "JPY",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "AEVO",
+        "free": 11758.0,
+        "locked": 0.0,
+        "total": 11758.0
+      },
+      {
+        "asset": "BOME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ETHFI",
+        "free": 644.0,
+        "locked": 0.0,
+        "total": 644.0
+      },
+      {
+        "asset": "ENA",
+        "free": 2065.0,
+        "locked": 0.0,
+        "total": 2065.0
+      },
+      {
+        "asset": "W",
+        "free": 13031.0,
+        "locked": 0.0,
+        "total": 13031.0
+      },
+      {
+        "asset": "TNSR",
+        "free": 6333.0,
+        "locked": 0.0,
+        "total": 6333.0
+      },
+      {
+        "asset": "SAGA",
+        "free": 7960.0,
+        "locked": 0.0,
+        "total": 7960.0
+      },
+      {
+        "asset": "MXN",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "TAO",
+        "free": 1.0,
+        "locked": 0.0,
+        "total": 1.0
+      },
+      {
+        "asset": "REZ",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BB",
+        "free": 7277.0,
+        "locked": 0.0,
+        "total": 7277.0
+      },
+      {
+        "asset": "NOT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "COP",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "IO",
+        "free": 2940.0,
+        "locked": 0.0,
+        "total": 2940.0
+      },
+      {
+        "asset": "ZK",
+        "free": 14472.0,
+        "locked": 0.0,
+        "total": 14472.0
+      },
+      {
+        "asset": "LISTA",
+        "free": 2831.0,
+        "locked": 0.0,
+        "total": 2831.0
+      },
+      {
+        "asset": "ZRO",
+        "free": 354.0,
+        "locked": 0.0,
+        "total": 354.0
+      },
+      {
+        "asset": "G",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BANANA",
+        "free": 66.0,
+        "locked": 0.0,
+        "total": 66.0
+      },
+      {
+        "asset": "RENDER",
+        "free": 212.0,
+        "locked": 0.0,
+        "total": 212.0
+      },
+      {
+        "asset": "TON",
+        "free": 269.0,
+        "locked": 0.0,
+        "total": 269.0
+      },
+      {
+        "asset": "DOGS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "EURI",
+        "free": 427.0,
+        "locked": 0.0,
+        "total": 427.0
+      },
+      {
+        "asset": "POL",
+        "free": 3884.0,
+        "locked": 0.0,
+        "total": 3884.0
+      },
+      {
+        "asset": "NEIRO",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TURBO",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "1MBABYDOGE",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "CATI",
+        "free": 8284.0,
+        "locked": 0.0,
+        "total": 8284.0
+      },
+      {
+        "asset": "HMSTR",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "EIGEN",
+        "free": 1174.0,
+        "locked": 0.0,
+        "total": 1174.0
+      },
+      {
+        "asset": "BNSOL",
+        "free": 3.0,
+        "locked": 0.0,
+        "total": 3.0
+      },
+      {
+        "asset": "SCR",
+        "free": 6218.0,
+        "locked": 0.0,
+        "total": 6218.0
+      },
+      {
+        "asset": "LUMIA",
+        "free": 3816.0,
+        "locked": 0.0,
+        "total": 3816.0
+      },
+      {
+        "asset": "KAIA",
+        "free": 7348.0,
+        "locked": 0.0,
+        "total": 7348.0
+      },
+      {
+        "asset": "COW",
+        "free": 2114.0,
+        "locked": 0.0,
+        "total": 2114.0
+      },
+      {
+        "asset": "CETUS",
+        "free": 17896.0,
+        "locked": 0.0,
+        "total": 17896.0
+      },
+      {
+        "asset": "PNUT",
+        "free": 5520.0,
+        "locked": 0.0,
+        "total": 5520.0
+      },
+      {
+        "asset": "ACT",
+        "free": 18311.0,
+        "locked": 0.0,
+        "total": 18311.0
+      },
+      {
+        "asset": "USUAL",
+        "free": 17731.0,
+        "locked": 0.0,
+        "total": 17731.0
+      },
+      {
+        "asset": "THE",
+        "free": 2282.0,
+        "locked": 0.0,
+        "total": 2282.0
+      },
+      {
+        "asset": "ACX",
+        "free": 9192.0,
+        "locked": 0.0,
+        "total": 9192.0
+      },
+      {
+        "asset": "ORCA",
+        "free": 418.0,
+        "locked": 0.0,
+        "total": 418.0
+      },
+      {
+        "asset": "MOVE",
+        "free": 13113.0,
+        "locked": 0.0,
+        "total": 13113.0
+      },
+      {
+        "asset": "ME",
+        "free": 2213.0,
+        "locked": 0.0,
+        "total": 2213.0
+      },
+      {
+        "asset": "VELODROME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "VANA",
+        "free": 204.0,
+        "locked": 0.0,
+        "total": 204.0
+      },
+      {
+        "asset": "1000CAT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "PENGU",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BIO",
+        "free": 10258.0,
+        "locked": 0.0,
+        "total": 10258.0
+      },
+      {
+        "asset": "D",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AIXBT",
+        "free": 12560.0,
+        "locked": 0.0,
+        "total": 12560.0
+      },
+      {
+        "asset": "CGPT",
+        "free": 14465.0,
+        "locked": 0.0,
+        "total": 14465.0
+      },
+      {
+        "asset": "COOKIE",
+        "free": 10865.0,
+        "locked": 0.0,
+        "total": 10865.0
+      },
+      {
+        "asset": "S",
+        "free": 5317.0,
+        "locked": 0.0,
+        "total": 5317.0
+      },
+      {
+        "asset": "SOLV",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TRUMP",
+        "free": 91.0,
+        "locked": 0.0,
+        "total": 91.0
+      },
+      {
+        "asset": "ANIME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BERA",
+        "free": 802.0,
+        "locked": 0.0,
+        "total": 802.0
+      },
+      {
+        "asset": "1000CHEEMS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TST",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "LAYER",
+        "free": 2777.0,
+        "locked": 0.0,
+        "total": 2777.0
+      },
+      {
+        "asset": "HEI",
+        "free": 3854.0,
+        "locked": 0.0,
+        "total": 3854.0
+      },
+      {
+        "asset": "KAITO",
+        "free": 906.0,
+        "locked": 0.0,
+        "total": 906.0
+      },
+      {
+        "asset": "SHELL",
+        "free": 9461.0,
+        "locked": 0.0,
+        "total": 9461.0
+      },
+      {
+        "asset": "RED",
+        "free": 2011.0,
+        "locked": 0.0,
+        "total": 2011.0
+      },
+      {
+        "asset": "GPS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "RON",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "EPIC",
+        "free": 608.0,
+        "locked": 0.0,
+        "total": 608.0
+      },
+      {
+        "asset": "BMT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "FORM",
+        "free": 1336.0,
+        "locked": 0.0,
+        "total": 1336.0
+      },
+      {
+        "asset": "XUSD",
+        "free": 499.0,
+        "locked": 0.0,
+        "total": 499.0
+      },
+      {
+        "asset": "CZK",
+        "free": 18466.0,
+        "locked": 0.0,
+        "total": 18466.0
+      },
+      {
+        "asset": "NIL",
+        "free": 6727.0,
+        "locked": 0.0,
+        "total": 6727.0
+      },
+      {
+        "asset": "PARTI",
+        "free": 4702.0,
+        "locked": 0.0,
+        "total": 4702.0
+      },
+      {
+        "asset": "MUBARAK",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TUT",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BROCCOLI714",
+        "free": 14887.0,
+        "locked": 0.0,
+        "total": 14887.0
+      },
+      {
+        "asset": "BANANAS31",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "GUN",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BABY",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "ONDO",
+        "free": 1147.0,
+        "locked": 0.0,
+        "total": 1147.0
+      },
+      {
+        "asset": "BIGTIME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "VIRTUAL",
+        "free": 463.0,
+        "locked": 0.0,
+        "total": 463.0
+      },
+      {
+        "asset": "KERNEL",
+        "free": 6274.0,
+        "locked": 0.0,
+        "total": 6274.0
+      },
+      {
+        "asset": "WCT",
+        "free": 6055.0,
+        "locked": 0.0,
+        "total": 6055.0
+      },
+      {
+        "asset": "HYPER",
+        "free": 3838.0,
+        "locked": 0.0,
+        "total": 3838.0
+      },
+      {
+        "asset": "INIT",
+        "free": 5303.0,
+        "locked": 0.0,
+        "total": 5303.0
+      },
+      {
+        "asset": "SIGN",
+        "free": 12985.0,
+        "locked": 0.0,
+        "total": 12985.0
+      },
+      {
+        "asset": "STO",
+        "free": 6211.0,
+        "locked": 0.0,
+        "total": 6211.0
+      },
+      {
+        "asset": "SYRUP",
+        "free": 1363.0,
+        "locked": 0.0,
+        "total": 1363.0
+      },
+      {
+        "asset": "KMNO",
+        "free": 8399.0,
+        "locked": 0.0,
+        "total": 8399.0
+      },
+      {
+        "asset": "SXT",
+        "free": 17861.0,
+        "locked": 0.0,
+        "total": 17861.0
+      },
+      {
+        "asset": "NXPC",
+        "free": 1272.0,
+        "locked": 0.0,
+        "total": 1272.0
+      },
+      {
+        "asset": "AWE",
+        "free": 8601.0,
+        "locked": 0.0,
+        "total": 8601.0
+      },
+      {
+        "asset": "HAEDAL",
+        "free": 10814.0,
+        "locked": 0.0,
+        "total": 10814.0
+      },
+      {
+        "asset": "USD1",
+        "free": 499.0,
+        "locked": 0.0,
+        "total": 499.0
+      },
+      {
+        "asset": "HUMA",
+        "free": 17586.0,
+        "locked": 0.0,
+        "total": 17586.0
+      },
+      {
+        "asset": "A",
+        "free": 2774.0,
+        "locked": 0.0,
+        "total": 2774.0
+      },
+      {
+        "asset": "SOPH",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "RESOLV",
+        "free": 6389.0,
+        "locked": 0.0,
+        "total": 6389.0
+      },
+      {
+        "asset": "HOME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "SPK",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "NEWT",
+        "free": 4699.0,
+        "locked": 0.0,
+        "total": 4699.0
+      },
+      {
+        "asset": "SAHARA",
+        "free": 17599.0,
+        "locked": 0.0,
+        "total": 17599.0
+      },
+      {
+        "asset": "LA",
+        "free": 1515.0,
+        "locked": 0.0,
+        "total": 1515.0
+      },
+      {
+        "asset": "ERA",
+        "free": 2326.0,
+        "locked": 0.0,
+        "total": 2326.0
+      },
+      {
+        "asset": "C",
+        "free": 5780.0,
+        "locked": 0.0,
+        "total": 5780.0
+      },
+      {
+        "asset": "TREE",
+        "free": 4406.0,
+        "locked": 0.0,
+        "total": 4406.0
+      },
+      {
+        "asset": "A2Z",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "TOWNS",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "PROVE",
+        "free": 1111.0,
+        "locked": 0.0,
+        "total": 1111.0
+      },
+      {
+        "asset": "BFUSD",
+        "free": 500.0,
+        "locked": 0.0,
+        "total": 500.0
+      },
+      {
+        "asset": "PLUME",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "DOLO",
+        "free": 10509.0,
+        "locked": 0.0,
+        "total": 10509.0
+      },
+      {
+        "asset": "MITO",
+        "free": 7187.0,
+        "locked": 0.0,
+        "total": 7187.0
+      },
+      {
+        "asset": "WLFI",
+        "free": 2931.0,
+        "locked": 0.0,
+        "total": 2931.0
+      },
+      {
+        "asset": "SOMI",
+        "free": 1832.0,
+        "locked": 0.0,
+        "total": 1832.0
+      },
+      {
+        "asset": "OPEN",
+        "free": 2784.0,
+        "locked": 0.0,
+        "total": 2784.0
+      },
+      {
+        "asset": "USDE",
+        "free": 499.0,
+        "locked": 0.0,
+        "total": 499.0
+      },
+      {
+        "asset": "LINEA",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "HOLO",
+        "free": 6475.0,
+        "locked": 0.0,
+        "total": 6475.0
+      },
+      {
+        "asset": "PUMP",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "AVNT",
+        "free": 1488.0,
+        "locked": 0.0,
+        "total": 1488.0
+      },
+      {
+        "asset": "ZKC",
+        "free": 4126.0,
+        "locked": 0.0,
+        "total": 4126.0
+      },
+      {
+        "asset": "SKY",
+        "free": 7985.0,
+        "locked": 0.0,
+        "total": 7985.0
+      },
+      {
+        "asset": "BARD",
+        "free": 615.0,
+        "locked": 0.0,
+        "total": 615.0
+      },
+      {
+        "asset": "0G",
+        "free": 519.0,
+        "locked": 0.0,
+        "total": 519.0
+      },
+      {
+        "asset": "HEMI",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "XPL",
+        "free": 2704.0,
+        "locked": 0.0,
+        "total": 2704.0
+      },
+      {
+        "asset": "MIRA",
+        "free": 3352.0,
+        "locked": 0.0,
+        "total": 3352.0
+      },
+      {
+        "asset": "FF",
+        "free": 5353.0,
+        "locked": 0.0,
+        "total": 5353.0
+      },
+      {
+        "asset": "EDEN",
+        "free": 7292.0,
+        "locked": 0.0,
+        "total": 7292.0
+      },
+      {
+        "asset": "NOM",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "2Z",
+        "free": 4171.0,
+        "locked": 0.0,
+        "total": 4171.0
+      },
+      {
+        "asset": "MORPHO",
+        "free": 401.0,
+        "locked": 0.0,
+        "total": 401.0
+      },
+      {
+        "asset": "ASTER",
+        "free": 663.0,
+        "locked": 0.0,
+        "total": 663.0
+      },
+      {
+        "asset": "WAL",
+        "free": 3545.0,
+        "locked": 0.0,
+        "total": 3545.0
+      },
+      {
+        "asset": "EUL",
+        "free": 150.0,
+        "locked": 0.0,
+        "total": 150.0
+      },
+      {
+        "asset": "ENSO",
+        "free": 684.0,
+        "locked": 0.0,
+        "total": 684.0
+      },
+      {
+        "asset": "YB",
+        "free": 1148.0,
+        "locked": 0.0,
+        "total": 1148.0
+      },
+      {
+        "asset": "ZBT",
+        "free": 3955.0,
+        "locked": 0.0,
+        "total": 3955.0
+      },
+      {
+        "asset": "TURTLE",
+        "free": 7952.0,
+        "locked": 0.0,
+        "total": 7952.0
+      },
+      {
+        "asset": "GIGGLE",
+        "free": 7.0,
+        "locked": 0.0,
+        "total": 7.0
+      },
+      {
+        "asset": "F",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "KITE",
+        "free": 5359.0,
+        "locked": 0.0,
+        "total": 5359.0
+      },
+      {
+        "asset": "MMT",
+        "free": 2000.0,
+        "locked": 0.0,
+        "total": 2000.0
+      },
+      {
+        "asset": "SAPIEN",
+        "free": 3351.0,
+        "locked": 0.0,
+        "total": 3351.0
+      },
+      {
+        "asset": "ALLO",
+        "free": 4206.0,
+        "locked": 0.0,
+        "total": 4206.0
+      },
+      {
+        "asset": "BANK",
+        "free": 10729.0,
+        "locked": 0.0,
+        "total": 10729.0
+      },
+      {
+        "asset": "MET",
+        "free": 1790.0,
+        "locked": 0.0,
+        "total": 1790.0
+      },
+      {
+        "asset": "USD",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "IDR",
+        "free": 10000.0,
+        "locked": 0.0,
+        "total": 10000.0
+      },
+      {
+        "asset": "AT",
+        "free": 3134.0,
+        "locked": 0.0,
+        "total": 3134.0
+      },
+      {
+        "asset": "KGST",
+        "free": 18446.0,
+        "locked": 0.0,
+        "total": 18446.0
+      },
+      {
+        "asset": "BREV",
+        "free": 978.0,
+        "locked": 0.0,
+        "total": 978.0
+      }
+    ],
+    "valuation": {
+      "total_usdt": 339530.57176036004,
+      "rows": [
+        {
+          "asset": "BTC",
+          "free": 0.99986,
+          "locked": 0.0,
+          "total": 0.99986,
+          "value_usdt": 77970.9625368,
+          "price_used": 77981.88,
+          "route": "BTCUSDT",
+          "weight_pct": 22.964342248341556
+        },
+        {
+          "asset": "WBTC",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 77643.89,
+          "price_used": 77643.89,
+          "route": "WBTCUSDT",
+          "weight_pct": 22.868011442221732
+        },
+        {
+          "asset": "USDC",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "value_usdt": 10009.999999999998,
+          "price_used": 1.001,
+          "route": "USDCUSDT",
+          "weight_pct": 2.9481881257706113
+        },
+        {
+          "asset": "USDT",
+          "free": 10009.9350403,
+          "locked": 0.0,
+          "total": 10009.9350403,
+          "value_usdt": 10009.9350403,
+          "price_used": 1.0,
+          "route": "USDT",
+          "weight_pct": 2.948168993561202
+        },
+        {
+          "asset": "TUSD",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "value_usdt": 9989.0,
+          "price_used": 0.9989,
+          "route": "TUSDUSDT",
+          "weight_pct": 2.9420031157165476
+        },
+        {
+          "asset": "FDUSD",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "value_usdt": 9986.0,
+          "price_used": 0.9986,
+          "route": "FDUSDUSDT",
+          "weight_pct": 2.941119542851681
+        },
+        {
+          "asset": "PAXG",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 4881.52,
+          "price_used": 4881.52,
+          "route": "PAXGUSDT",
+          "weight_pct": 1.4377262037674083
+        },
+        {
+          "asset": "YFI",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 2734.0,
+          "price_used": 2734.0,
+          "route": "YFIUSDT",
+          "weight_pct": 0.8052294041815037
+        },
+        {
+          "asset": "WBETH",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 2512.64,
+          "price_used": 2512.64,
+          "route": "WBETHUSDT",
+          "weight_pct": 0.740033507725901
+        },
+        {
+          "asset": "ETH",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 2382.24,
+          "price_used": 2382.24,
+          "route": "ETHUSDT",
+          "weight_pct": 0.701627540533045
+        },
+        {
+          "asset": "ENSO",
+          "free": 684.0,
+          "locked": 0.0,
+          "total": 684.0,
+          "value_usdt": 966.4920000000001,
+          "price_used": 1.413,
+          "route": "ENSOUSDT",
+          "weight_pct": 0.28465536843679223
+        },
+        {
+          "asset": "AXS",
+          "free": 517.0,
+          "locked": 0.0,
+          "total": 517.0,
+          "value_usdt": 954.899,
+          "price_used": 1.847,
+          "route": "AXSUSDT",
+          "weight_pct": 0.28124094836266045
+        },
+        {
+          "asset": "DUSK",
+          "free": 8790.0,
+          "locked": 0.0,
+          "total": 8790.0,
+          "value_usdt": 932.619,
+          "price_used": 0.1061,
+          "route": "DUSKUSDT",
+          "weight_pct": 0.27467894721958663
+        },
+        {
+          "asset": "BNB",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 772.88,
+          "price_used": 772.88,
+          "route": "BNBUSDT",
+          "weight_pct": 0.2276319319326264
+        },
+        {
+          "asset": "SYN",
+          "free": 8349.0,
+          "locked": 0.0,
+          "total": 8349.0,
+          "value_usdt": 770.6126999999999,
+          "price_used": 0.0923,
+          "route": "SYNUSDT",
+          "weight_pct": 0.22696415701378925
+        },
+        {
+          "asset": "KITE",
+          "free": 5359.0,
+          "locked": 0.0,
+          "total": 5359.0,
+          "value_usdt": 752.9395000000001,
+          "price_used": 0.1405,
+          "route": "KITEUSDT",
+          "weight_pct": 0.22175897036200415
+        },
+        {
+          "asset": "FXS",
+          "free": 804.0,
+          "locked": 0.0,
+          "total": 804.0,
+          "value_usdt": 681.792,
+          "price_used": 0.848,
+          "route": "FXSUSDT",
+          "weight_pct": 0.2008043035609787
+        },
+        {
+          "asset": "ZRO",
+          "free": 354.0,
+          "locked": 0.0,
+          "total": 354.0,
+          "value_usdt": 598.968,
+          "price_used": 1.692,
+          "route": "ZROUSDT",
+          "weight_pct": 0.1764106239077494
+        },
+        {
+          "asset": "STG",
+          "free": 4096.0,
+          "locked": 0.0,
+          "total": 4096.0,
+          "value_usdt": 596.3776,
+          "price_used": 0.1456,
+          "route": "STGUSDT",
+          "weight_pct": 0.1756476881913662
+        },
+        {
+          "asset": "THE",
+          "free": 2282.0,
+          "locked": 0.0,
+          "total": 2282.0,
+          "value_usdt": 556.5798,
+          "price_used": 0.2439,
+          "route": "THEUSDT",
+          "weight_pct": 0.16392626947090727
+        },
+        {
+          "asset": "HOME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 536.96306,
+          "price_used": 0.02911,
+          "route": "HOMEUSDT",
+          "weight_pct": 0.15814866308386138
+        },
+        {
+          "asset": "SANTOS",
+          "free": 272.0,
+          "locked": 0.0,
+          "total": 272.0,
+          "value_usdt": 515.712,
+          "price_used": 1.896,
+          "route": "SANTOSUSDT",
+          "weight_pct": 0.15188970976197938
+        },
+        {
+          "asset": "AEUR",
+          "free": 427.0,
+          "locked": 0.0,
+          "total": 427.0,
+          "value_usdt": 510.1369,
+          "price_used": 1.1947,
+          "route": "AEURUSDT",
+          "weight_pct": 0.15024770740234067
+        },
+        {
+          "asset": "RESOLV",
+          "free": 6389.0,
+          "locked": 0.0,
+          "total": 6389.0,
+          "value_usdt": 509.8422,
+          "price_used": 0.0798,
+          "route": "RESOLVUSDT",
+          "weight_pct": 0.15016091109458196
+        },
+        {
+          "asset": "EUR",
+          "free": 427.0,
+          "locked": 0.0,
+          "total": 427.0,
+          "value_usdt": 506.42199999999997,
+          "price_used": 1.186,
+          "route": "EURUSDT",
+          "weight_pct": 0.14915357912377666
+        },
+        {
+          "asset": "EURI",
+          "free": 427.0,
+          "locked": 0.0,
+          "total": 427.0,
+          "value_usdt": 506.2085,
+          "price_used": 1.1855,
+          "route": "EURIUSDT",
+          "weight_pct": 0.14909069818822704
+        },
+        {
+          "asset": "GUN",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 505.97378,
+          "price_used": 0.02743,
+          "route": "GUNUSDT",
+          "weight_pct": 0.14902156744727987
+        },
+        {
+          "asset": "BANK",
+          "free": 10729.0,
+          "locked": 0.0,
+          "total": 10729.0,
+          "value_usdt": 504.263,
+          "price_used": 0.047,
+          "route": "BANKUSDT",
+          "weight_pct": 0.14851770118536123
+        },
+        {
+          "asset": "AT",
+          "free": 3134.0,
+          "locked": 0.0,
+          "total": 3134.0,
+          "value_usdt": 503.6338,
+          "price_used": 0.1607,
+          "route": "ATUSDT",
+          "weight_pct": 0.14833238650316993
+        },
+        {
+          "asset": "BFUSD",
+          "free": 500.0,
+          "locked": 0.0,
+          "total": 500.0,
+          "value_usdt": 499.90000000000003,
+          "price_used": 0.9998,
+          "route": "BFUSDUSDT",
+          "weight_pct": 0.1472326917155573
+        },
+        {
+          "asset": "USDP",
+          "free": 499.0,
+          "locked": 0.0,
+          "total": 499.0,
+          "value_usdt": 499.6487,
+          "price_used": 1.0013,
+          "route": "USDPUSDT",
+          "weight_pct": 0.14715867776191036
+        },
+        {
+          "asset": "XUSD",
+          "free": 499.0,
+          "locked": 0.0,
+          "total": 499.0,
+          "value_usdt": 499.59880000000004,
+          "price_used": 1.0012,
+          "route": "XUSDUSDT",
+          "weight_pct": 0.14714398099992476
+        },
+        {
+          "asset": "USD1",
+          "free": 499.0,
+          "locked": 0.0,
+          "total": 499.0,
+          "value_usdt": 499.2994,
+          "price_used": 1.0006,
+          "route": "USD1USDT",
+          "weight_pct": 0.14705580042801109
+        },
+        {
+          "asset": "USDE",
+          "free": 499.0,
+          "locked": 0.0,
+          "total": 499.0,
+          "value_usdt": 499.0,
+          "price_used": 1.0,
+          "route": "USDEUSDT",
+          "weight_pct": 0.1469676198560974
+        },
+        {
+          "asset": "CHZ",
+          "free": 11569.0,
+          "locked": 0.0,
+          "total": 11569.0,
+          "value_usdt": 498.39252,
+          "price_used": 0.04308,
+          "route": "CHZUSDT",
+          "weight_pct": 0.14678870224144774
+        },
+        {
+          "asset": "SCRT",
+          "free": 4465.0,
+          "locked": 0.0,
+          "total": 4465.0,
+          "value_usdt": 496.0615,
+          "price_used": 0.1111,
+          "route": "SCRTUSDT",
+          "weight_pct": 0.14610216023496087
+        },
+        {
+          "asset": "DCR",
+          "free": 28.0,
+          "locked": 0.0,
+          "total": 28.0,
+          "value_usdt": 491.40000000000003,
+          "price_used": 17.55,
+          "route": "DCRUSDT",
+          "weight_pct": 0.14472923526510278
+        },
+        {
+          "asset": "BCH",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 490.9,
+          "price_used": 490.9,
+          "route": "BCHUSDT",
+          "weight_pct": 0.14458197312095836
+        },
+        {
+          "asset": "SKY",
+          "free": 7985.0,
+          "locked": 0.0,
+          "total": 7985.0,
+          "value_usdt": 487.00515,
+          "price_used": 0.06099,
+          "route": "SKYUSDT",
+          "weight_pct": 0.14343484519671684
+        },
+        {
+          "asset": "EDU",
+          "free": 3162.0,
+          "locked": 0.0,
+          "total": 3162.0,
+          "value_usdt": 485.99940000000004,
+          "price_used": 0.1537,
+          "route": "EDUUSDT",
+          "weight_pct": 0.14313862739377042
+        },
+        {
+          "asset": "DASH",
+          "free": 11.0,
+          "locked": 0.0,
+          "total": 11.0,
+          "value_usdt": 484.99,
+          "price_used": 44.09,
+          "route": "DASHUSDT",
+          "weight_pct": 0.1428413345771717
+        },
+        {
+          "asset": "TRX",
+          "free": 1688.0,
+          "locked": 0.0,
+          "total": 1688.0,
+          "value_usdt": 480.5736,
+          "price_used": 0.2847,
+          "route": "TRXUSDT",
+          "weight_pct": 0.14154059751037318
+        },
+        {
+          "asset": "RIF",
+          "free": 13372.0,
+          "locked": 0.0,
+          "total": 13372.0,
+          "value_usdt": 476.0432,
+          "price_used": 0.0356,
+          "route": "RIFUSDT",
+          "weight_pct": 0.14020628467470972
+        },
+        {
+          "asset": "STO",
+          "free": 6211.0,
+          "locked": 0.0,
+          "total": 6211.0,
+          "value_usdt": 475.7626,
+          "price_used": 0.0766,
+          "route": "STOUSDT",
+          "weight_pct": 0.14012364115941592
+        },
+        {
+          "asset": "JST",
+          "free": 11767.0,
+          "locked": 0.0,
+          "total": 11767.0,
+          "value_usdt": 475.73981000000003,
+          "price_used": 0.04043,
+          "route": "JSTUSDT",
+          "weight_pct": 0.14011692895088582
+        },
+        {
+          "asset": "SXT",
+          "free": 17861.0,
+          "locked": 0.0,
+          "total": 17861.0,
+          "value_usdt": 473.31649999999996,
+          "price_used": 0.0265,
+          "route": "SXTUSDT",
+          "weight_pct": 0.1394032052978327
+        },
+        {
+          "asset": "RAD",
+          "free": 1470.0,
+          "locked": 0.0,
+          "total": 1470.0,
+          "value_usdt": 468.93,
+          "price_used": 0.319,
+          "route": "RADUSDT",
+          "weight_pct": 0.13811127450725405
+        },
+        {
+          "asset": "SIGN",
+          "free": 12985.0,
+          "locked": 0.0,
+          "total": 12985.0,
+          "value_usdt": 466.29134999999997,
+          "price_used": 0.03591,
+          "route": "SIGNUSDT",
+          "weight_pct": 0.13733412799396086
+        },
+        {
+          "asset": "NXPC",
+          "free": 1272.0,
+          "locked": 0.0,
+          "total": 1272.0,
+          "value_usdt": 465.4248,
+          "price_used": 0.3659,
+          "route": "NXPCUSDT",
+          "weight_pct": 0.13707890797194422
+        },
+        {
+          "asset": "PORTO",
+          "free": 445.0,
+          "locked": 0.0,
+          "total": 445.0,
+          "value_usdt": 463.24499999999995,
+          "price_used": 1.041,
+          "route": "PORTOUSDT",
+          "weight_pct": 0.13643690392833235
+        },
+        {
+          "asset": "AWE",
+          "free": 8601.0,
+          "locked": 0.0,
+          "total": 8601.0,
+          "value_usdt": 461.52966,
+          "price_used": 0.05366,
+          "route": "AWEUSDT",
+          "weight_pct": 0.1359316946356591
+        },
+        {
+          "asset": "INIT",
+          "free": 5303.0,
+          "locked": 0.0,
+          "total": 5303.0,
+          "value_usdt": 453.93679999999995,
+          "price_used": 0.0856,
+          "route": "INITUSDT",
+          "weight_pct": 0.1336954129480828
+        },
+        {
+          "asset": "MANTA",
+          "free": 6069.0,
+          "locked": 0.0,
+          "total": 6069.0,
+          "value_usdt": 452.74739999999997,
+          "price_used": 0.0746,
+          "route": "MANTAUSDT",
+          "weight_pct": 0.13334510575959213
+        },
+        {
+          "asset": "ASR",
+          "free": 329.0,
+          "locked": 0.0,
+          "total": 329.0,
+          "value_usdt": 452.375,
+          "price_used": 1.375,
+          "route": "ASRUSDT",
+          "weight_pct": 0.1332354249146334
+        },
+        {
+          "asset": "MORPHO",
+          "free": 401.0,
+          "locked": 0.0,
+          "total": 401.0,
+          "value_usdt": 443.907,
+          "price_used": 1.107,
+          "route": "MORPHOUSDT",
+          "weight_pct": 0.13074139324140407
+        },
+        {
+          "asset": "ATM",
+          "free": 518.0,
+          "locked": 0.0,
+          "total": 518.0,
+          "value_usdt": 440.818,
+          "price_used": 0.851,
+          "route": "ATMUSDT",
+          "weight_pct": 0.12983160771488006
+        },
+        {
+          "asset": "PIVX",
+          "free": 3659.0,
+          "locked": 0.0,
+          "total": 3659.0,
+          "value_usdt": 437.9823,
+          "price_used": 0.1197,
+          "route": "PIVXUSDT",
+          "weight_pct": 0.12899642519057958
+        },
+        {
+          "asset": "NMR",
+          "free": 49.0,
+          "locked": 0.0,
+          "total": 49.0,
+          "value_usdt": 437.08,
+          "price_used": 8.92,
+          "route": "NMRUSDT",
+          "weight_pct": 0.12873067592525664
+        },
+        {
+          "asset": "HUMA",
+          "free": 17586.0,
+          "locked": 0.0,
+          "total": 17586.0,
+          "value_usdt": 437.01210000000003,
+          "price_used": 0.02485,
+          "route": "HUMAUSDT",
+          "weight_pct": 0.12871067772608183
+        },
+        {
+          "asset": "WAN",
+          "free": 6408.0,
+          "locked": 0.0,
+          "total": 6408.0,
+          "value_usdt": 434.4624,
+          "price_used": 0.0678,
+          "route": "WANUSDT",
+          "weight_pct": 0.12795972914823195
+        },
+        {
+          "asset": "SSV",
+          "free": 115.0,
+          "locked": 0.0,
+          "total": 115.0,
+          "value_usdt": 434.01,
+          "price_used": 3.774,
+          "route": "SSVUSDT",
+          "weight_pct": 0.1278264863602101
+        },
+        {
+          "asset": "2Z",
+          "free": 4171.0,
+          "locked": 0.0,
+          "total": 4171.0,
+          "value_usdt": 433.40861,
+          "price_used": 0.10391,
+          "route": "2ZUSDT",
+          "weight_pct": 0.12764936239847613
+        },
+        {
+          "asset": "AUCTION",
+          "free": 89.0,
+          "locked": 0.0,
+          "total": 89.0,
+          "value_usdt": 432.54,
+          "price_used": 4.86,
+          "route": "AUCTIONUSDT",
+          "weight_pct": 0.1273935356564256
+        },
+        {
+          "asset": "REQ",
+          "free": 4642.0,
+          "locked": 0.0,
+          "total": 4642.0,
+          "value_usdt": 432.1702,
+          "price_used": 0.0931,
+          "route": "REQUSDT",
+          "weight_pct": 0.12728462057461642
+        },
+        {
+          "asset": "SFP",
+          "free": 1416.0,
+          "locked": 0.0,
+          "total": 1416.0,
+          "value_usdt": 430.03920000000005,
+          "price_used": 0.3037,
+          "route": "SFPUSDT",
+          "weight_pct": 0.12665698931627306
+        },
+        {
+          "asset": "CVX",
+          "free": 237.0,
+          "locked": 0.0,
+          "total": 237.0,
+          "value_usdt": 427.548,
+          "price_used": 1.804,
+          "route": "CVXUSDT",
+          "weight_pct": 0.12592327040928808
+        },
+        {
+          "asset": "BIFI",
+          "free": 3.0,
+          "locked": 0.0,
+          "total": 3.0,
+          "value_usdt": 426.0,
+          "price_used": 142.0,
+          "route": "BIFIUSDT",
+          "weight_pct": 0.12546734681101704
+        },
+        {
+          "asset": "SOMI",
+          "free": 1832.0,
+          "locked": 0.0,
+          "total": 1832.0,
+          "value_usdt": 425.3904,
+          "price_used": 0.2322,
+          "route": "SOMIUSDT",
+          "weight_pct": 0.1252878048048762
+        },
+        {
+          "asset": "ZKC",
+          "free": 4126.0,
+          "locked": 0.0,
+          "total": 4126.0,
+          "value_usdt": 420.43940000000003,
+          "price_used": 0.1019,
+          "route": "ZKCUSDT",
+          "weight_pct": 0.1238296150535585
+        },
+        {
+          "asset": "LAZIO",
+          "free": 457.0,
+          "locked": 0.0,
+          "total": 457.0,
+          "value_usdt": 419.526,
+          "price_used": 0.918,
+          "route": "LAZIOUSDT",
+          "weight_pct": 0.12356059656863552
+        },
+        {
+          "asset": "HEI",
+          "free": 3854.0,
+          "locked": 0.0,
+          "total": 3854.0,
+          "value_usdt": 418.5444,
+          "price_used": 0.1086,
+          "route": "HEIUSDT",
+          "weight_pct": 0.12327149152725127
+        },
+        {
+          "asset": "MET",
+          "free": 1790.0,
+          "locked": 0.0,
+          "total": 1790.0,
+          "value_usdt": 418.144,
+          "price_used": 0.2336,
+          "route": "METUSDT",
+          "weight_pct": 0.12315356400222045
+        },
+        {
+          "asset": "JUV",
+          "free": 674.0,
+          "locked": 0.0,
+          "total": 674.0,
+          "value_usdt": 415.18399999999997,
+          "price_used": 0.616,
+          "route": "JUVUSDT",
+          "weight_pct": 0.12228177210888568
+        },
+        {
+          "asset": "CITY",
+          "free": 733.0,
+          "locked": 0.0,
+          "total": 733.0,
+          "value_usdt": 414.145,
+          "price_used": 0.565,
+          "route": "CITYUSDT",
+          "weight_pct": 0.12197576137335364
+        },
+        {
+          "asset": "FF",
+          "free": 5353.0,
+          "locked": 0.0,
+          "total": 5353.0,
+          "value_usdt": 412.181,
+          "price_used": 0.077,
+          "route": "FFUSDT",
+          "weight_pct": 0.1213973156711545
+        },
+        {
+          "asset": "RED",
+          "free": 2011.0,
+          "locked": 0.0,
+          "total": 2011.0,
+          "value_usdt": 409.84180000000003,
+          "price_used": 0.2038,
+          "route": "REDUSDT",
+          "weight_pct": 0.1207083644559894
+        },
+        {
+          "asset": "AVA",
+          "free": 1503.0,
+          "locked": 0.0,
+          "total": 1503.0,
+          "value_usdt": 409.7178,
+          "price_used": 0.2726,
+          "route": "AVAUSDT",
+          "weight_pct": 0.12067184344424159
+        },
+        {
+          "asset": "XNO",
+          "free": 671.0,
+          "locked": 0.0,
+          "total": 671.0,
+          "value_usdt": 409.31,
+          "price_used": 0.61,
+          "route": "XNOUSDT",
+          "weight_pct": 0.12055173643947742
+        },
+        {
+          "asset": "PSG",
+          "free": 572.0,
+          "locked": 0.0,
+          "total": 572.0,
+          "value_usdt": 408.97999999999996,
+          "price_used": 0.715,
+          "route": "PSGUSDT",
+          "weight_pct": 0.12045454342434211
+        },
+        {
+          "asset": "HOLO",
+          "free": 6475.0,
+          "locked": 0.0,
+          "total": 6475.0,
+          "value_usdt": 408.57250000000005,
+          "price_used": 0.0631,
+          "route": "HOLOUSDT",
+          "weight_pct": 0.12033452477686447
+        },
+        {
+          "asset": "NEXO",
+          "free": 506.0,
+          "locked": 0.0,
+          "total": 506.0,
+          "value_usdt": 408.34200000000004,
+          "price_used": 0.807,
+          "route": "NEXOUSDT",
+          "weight_pct": 0.12026663692841391
+        },
+        {
+          "asset": "BAR",
+          "free": 840.0,
+          "locked": 0.0,
+          "total": 840.0,
+          "value_usdt": 405.71999999999997,
+          "price_used": 0.483,
+          "route": "BARUSDT",
+          "weight_pct": 0.11949439424452074
+        },
+        {
+          "asset": "KAIA",
+          "free": 7348.0,
+          "locked": 0.0,
+          "total": 7348.0,
+          "value_usdt": 401.2008,
+          "price_used": 0.0546,
+          "route": "KAIAUSDT",
+          "weight_pct": 0.11816338008088612
+        },
+        {
+          "asset": "LQTY",
+          "free": 1231.0,
+          "locked": 0.0,
+          "total": 1231.0,
+          "value_usdt": 398.844,
+          "price_used": 0.324,
+          "route": "LQTYUSDT",
+          "weight_pct": 0.11746924523824713
+        },
+        {
+          "asset": "AXL",
+          "free": 6295.0,
+          "locked": 0.0,
+          "total": 6295.0,
+          "value_usdt": 398.47349999999994,
+          "price_used": 0.0633,
+          "route": "AXLUSDT",
+          "weight_pct": 0.11736012398943614
+        },
+        {
+          "asset": "QNT",
+          "free": 6.0,
+          "locked": 0.0,
+          "total": 6.0,
+          "value_usdt": 397.68,
+          "price_used": 66.28,
+          "route": "QNTUSDT",
+          "weight_pct": 0.11712641896667901
+        },
+        {
+          "asset": "BARD",
+          "free": 615.0,
+          "locked": 0.0,
+          "total": 615.0,
+          "value_usdt": 397.4745,
+          "price_used": 0.6463,
+          "route": "BARDUSDT",
+          "weight_pct": 0.11706589422543566
+        },
+        {
+          "asset": "GLM",
+          "free": 1906.0,
+          "locked": 0.0,
+          "total": 1906.0,
+          "value_usdt": 397.2104,
+          "price_used": 0.2084,
+          "route": "GLMUSDT",
+          "weight_pct": 0.1169881103608986
+        },
+        {
+          "asset": "SAND",
+          "free": 4052.0,
+          "locked": 0.0,
+          "total": 4052.0,
+          "value_usdt": 393.8544,
+          "price_used": 0.0972,
+          "route": "SANDUSDT",
+          "weight_pct": 0.11599968684940147
+        },
+        {
+          "asset": "SYRUP",
+          "free": 1363.0,
+          "locked": 0.0,
+          "total": 1363.0,
+          "value_usdt": 393.3618,
+          "price_used": 0.2886,
+          "route": "SYRUPUSDT",
+          "weight_pct": 0.11585460418499043
+        },
+        {
+          "asset": "ICP",
+          "free": 151.0,
+          "locked": 0.0,
+          "total": 151.0,
+          "value_usdt": 393.204,
+          "price_used": 2.604,
+          "route": "ICPUSDT",
+          "weight_pct": 0.11580812825229847
+        },
+        {
+          "asset": "RUNE",
+          "free": 847.0,
+          "locked": 0.0,
+          "total": 847.0,
+          "value_usdt": 393.00800000000004,
+          "price_used": 0.464,
+          "route": "RUNEUSDT",
+          "weight_pct": 0.11575040149179389
+        },
+        {
+          "asset": "AUDIO",
+          "free": 15867.0,
+          "locked": 0.0,
+          "total": 15867.0,
+          "value_usdt": 391.9149,
+          "price_used": 0.0247,
+          "route": "AUDIOUSDT",
+          "weight_pct": 0.1154284569922654
+        },
+        {
+          "asset": "CATI",
+          "free": 8284.0,
+          "locked": 0.0,
+          "total": 8284.0,
+          "value_usdt": 391.83320000000003,
+          "price_used": 0.0473,
+          "route": "CATIUSDT",
+          "weight_pct": 0.11540439435791222
+        },
+        {
+          "asset": "ARDR",
+          "free": 7895.0,
+          "locked": 0.0,
+          "total": 7895.0,
+          "value_usdt": 391.2762,
+          "price_used": 0.04956,
+          "route": "ARDRUSDT",
+          "weight_pct": 0.11524034432933536
+        },
+        {
+          "asset": "ATOM",
+          "free": 207.0,
+          "locked": 0.0,
+          "total": 207.0,
+          "value_usdt": 391.22999999999996,
+          "price_used": 1.89,
+          "route": "ATOMUSDT",
+          "weight_pct": 0.11522673730721641
+        },
+        {
+          "asset": "BERA",
+          "free": 802.0,
+          "locked": 0.0,
+          "total": 802.0,
+          "value_usdt": 390.574,
+          "price_used": 0.487,
+          "route": "BERAUSDT",
+          "weight_pct": 0.11503352937409898
+        },
+        {
+          "asset": "CHESS",
+          "free": 16289.0,
+          "locked": 0.0,
+          "total": 16289.0,
+          "value_usdt": 389.46999,
+          "price_used": 0.02391,
+          "route": "CHESSUSDT",
+          "weight_pct": 0.1147083716145853
+        },
+        {
+          "asset": "TURTLE",
+          "free": 7952.0,
+          "locked": 0.0,
+          "total": 7952.0,
+          "value_usdt": 388.8528,
+          "price_used": 0.0489,
+          "route": "TURTLEUSDT",
+          "weight_pct": 0.11452659416909636
+        },
+        {
+          "asset": "TRUMP",
+          "free": 91.0,
+          "locked": 0.0,
+          "total": 91.0,
+          "value_usdt": 388.84299999999996,
+          "price_used": 4.273,
+          "route": "TRUMPUSDT",
+          "weight_pct": 0.11452370783107112
+        },
+        {
+          "asset": "NEWT",
+          "free": 4699.0,
+          "locked": 0.0,
+          "total": 4699.0,
+          "value_usdt": 388.1374,
+          "price_used": 0.0826,
+          "route": "NEWTUSDT",
+          "weight_pct": 0.11431589149325458
+        },
+        {
+          "asset": "TWT",
+          "free": 539.0,
+          "locked": 0.0,
+          "total": 539.0,
+          "value_usdt": 387.2176,
+          "price_used": 0.7184,
+          "route": "TWTUSDT",
+          "weight_pct": 0.11404498805288656
+        },
+        {
+          "asset": "HYPER",
+          "free": 3838.0,
+          "locked": 0.0,
+          "total": 3838.0,
+          "value_usdt": 386.4866,
+          "price_used": 0.1007,
+          "route": "HYPERUSDT",
+          "weight_pct": 0.11382969079814745
+        },
+        {
+          "asset": "WLFI",
+          "free": 2931.0,
+          "locked": 0.0,
+          "total": 2931.0,
+          "value_usdt": 386.3058,
+          "price_used": 0.1318,
+          "route": "WLFIUSDT",
+          "weight_pct": 0.11377644080682484
+        },
+        {
+          "asset": "JUP",
+          "free": 2262.0,
+          "locked": 0.0,
+          "total": 2262.0,
+          "value_usdt": 384.0876,
+          "price_used": 0.1698,
+          "route": "JUPUSDT",
+          "weight_pct": 0.1131231270305427
+        },
+        {
+          "asset": "GAS",
+          "free": 232.0,
+          "locked": 0.0,
+          "total": 232.0,
+          "value_usdt": 383.26399999999995,
+          "price_used": 1.652,
+          "route": "GASUSDT",
+          "weight_pct": 0.11288055682670804
+        },
+        {
+          "asset": "ERA",
+          "free": 2326.0,
+          "locked": 0.0,
+          "total": 2326.0,
+          "value_usdt": 383.09220000000005,
+          "price_used": 0.1647,
+          "route": "ERAUSDT",
+          "weight_pct": 0.11282995755398006
+        },
+        {
+          "asset": "ID",
+          "free": 7055.0,
+          "locked": 0.0,
+          "total": 7055.0,
+          "value_usdt": 383.0865,
+          "price_used": 0.0543,
+          "route": "IDUSDT",
+          "weight_pct": 0.1128282787655368
+        },
+        {
+          "asset": "LPT",
+          "free": 150.0,
+          "locked": 0.0,
+          "total": 150.0,
+          "value_usdt": 382.8,
+          "price_used": 2.552,
+          "route": "LPTUSDT",
+          "weight_pct": 0.11274389755694207
+        },
+        {
+          "asset": "XTZ",
+          "free": 868.0,
+          "locked": 0.0,
+          "total": 868.0,
+          "value_usdt": 382.5276,
+          "price_used": 0.4407,
+          "route": "XTZUSDT",
+          "weight_pct": 0.1126636691408122
+        },
+        {
+          "asset": "GNS",
+          "free": 440.0,
+          "locked": 0.0,
+          "total": 440.0,
+          "value_usdt": 381.48,
+          "price_used": 0.867,
+          "route": "GNSUSDT",
+          "weight_pct": 0.11235512549640089
+        },
+        {
+          "asset": "MANA",
+          "free": 3463.0,
+          "locked": 0.0,
+          "total": 3463.0,
+          "value_usdt": 380.58369999999996,
+          "price_used": 0.1099,
+          "route": "MANAUSDT",
+          "weight_pct": 0.11209114337680766
+        },
+        {
+          "asset": "GHST",
+          "free": 2659.0,
+          "locked": 0.0,
+          "total": 2659.0,
+          "value_usdt": 380.23699999999997,
+          "price_used": 0.143,
+          "route": "GHSTUSDT",
+          "weight_pct": 0.11198903180605793
+        },
+        {
+          "asset": "ACM",
+          "free": 865.0,
+          "locked": 0.0,
+          "total": 865.0,
+          "value_usdt": 379.735,
+          "price_used": 0.439,
+          "route": "ACMUSDT",
+          "weight_pct": 0.11184118061333698
+        },
+        {
+          "asset": "ADX",
+          "free": 4586.0,
+          "locked": 0.0,
+          "total": 4586.0,
+          "value_usdt": 378.345,
+          "price_used": 0.0825,
+          "route": "ADXUSDT",
+          "weight_pct": 0.1114317918526156
+        },
+        {
+          "asset": "MTL",
+          "free": 1256.0,
+          "locked": 0.0,
+          "total": 1256.0,
+          "value_usdt": 378.056,
+          "price_used": 0.301,
+          "route": "MTLUSDT",
+          "weight_pct": 0.11134667433330013
+        },
+        {
+          "asset": "RONIN",
+          "free": 3469.0,
+          "locked": 0.0,
+          "total": 3469.0,
+          "value_usdt": 377.7741,
+          "price_used": 0.1089,
+          "route": "RONINUSDT",
+          "weight_pct": 0.11126364793643151
+        },
+        {
+          "asset": "OPEN",
+          "free": 2784.0,
+          "locked": 0.0,
+          "total": 2784.0,
+          "value_usdt": 377.5104,
+          "price_used": 0.1356,
+          "route": "OPENUSDT",
+          "weight_pct": 0.11118598188160977
+        },
+        {
+          "asset": "POL",
+          "free": 3884.0,
+          "locked": 0.0,
+          "total": 3884.0,
+          "value_usdt": 376.748,
+          "price_used": 0.097,
+          "route": "POLUSDT",
+          "weight_pct": 0.11096143656421842
+        },
+        {
+          "asset": "OGN",
+          "free": 15295.0,
+          "locked": 0.0,
+          "total": 15295.0,
+          "value_usdt": 376.257,
+          "price_used": 0.0246,
+          "route": "OGNUSDT",
+          "weight_pct": 0.11081682513866863
+        },
+        {
+          "asset": "RARE",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 374.4538,
+          "price_used": 0.0203,
+          "route": "RAREUSDT",
+          "weight_pct": 0.11028573894202633
+        },
+        {
+          "asset": "ALCX",
+          "free": 64.0,
+          "locked": 0.0,
+          "total": 64.0,
+          "value_usdt": 374.4,
+          "price_used": 5.85,
+          "route": "ALCXUSDT",
+          "weight_pct": 0.11026989353531637
+        },
+        {
+          "asset": "MINA",
+          "free": 5749.0,
+          "locked": 0.0,
+          "total": 5749.0,
+          "value_usdt": 374.2599,
+          "price_used": 0.0651,
+          "route": "MINAUSDT",
+          "weight_pct": 0.11022863068252713
+        },
+        {
+          "asset": "ARK",
+          "free": 1735.0,
+          "locked": 0.0,
+          "total": 1735.0,
+          "value_usdt": 374.06600000000003,
+          "price_used": 0.2156,
+          "route": "ARKUSDT",
+          "weight_pct": 0.11017152242302794
+        },
+        {
+          "asset": "CAKE",
+          "free": 256.0,
+          "locked": 0.0,
+          "total": 256.0,
+          "value_usdt": 373.76,
+          "price_used": 1.46,
+          "route": "CAKEUSDT",
+          "weight_pct": 0.11008139799081156
+        },
+        {
+          "asset": "POWR",
+          "free": 5312.0,
+          "locked": 0.0,
+          "total": 5312.0,
+          "value_usdt": 373.4336,
+          "price_used": 0.0703,
+          "route": "POWRUSDT",
+          "weight_pct": 0.10998526526311411
+        },
+        {
+          "asset": "WCT",
+          "free": 6055.0,
+          "locked": 0.0,
+          "total": 6055.0,
+          "value_usdt": 372.3825,
+          "price_used": 0.0615,
+          "route": "WCTUSDT",
+          "weight_pct": 0.10967569078369377
+        },
+        {
+          "asset": "PROVE",
+          "free": 1111.0,
+          "locked": 0.0,
+          "total": 1111.0,
+          "value_usdt": 371.074,
+          "price_used": 0.334,
+          "route": "PROVEUSDT",
+          "weight_pct": 0.10929030575246794
+        },
+        {
+          "asset": "STORJ",
+          "free": 3544.0,
+          "locked": 0.0,
+          "total": 3544.0,
+          "value_usdt": 370.34799999999996,
+          "price_used": 0.1045,
+          "route": "STORJUSDT",
+          "weight_pct": 0.10907648111917027
+        },
+        {
+          "asset": "CVC",
+          "free": 10619.0,
+          "locked": 0.0,
+          "total": 10619.0,
+          "value_usdt": 369.54119999999995,
+          "price_used": 0.0348,
+          "route": "CVCUSDT",
+          "weight_pct": 0.10883885892337887
+        },
+        {
+          "asset": "ONG",
+          "free": 5479.0,
+          "locked": 0.0,
+          "total": 5479.0,
+          "value_usdt": 369.2846,
+          "price_used": 0.0674,
+          "route": "ONGUSDT",
+          "weight_pct": 0.108763283991004
+        },
+        {
+          "asset": "POLYX",
+          "free": 8030.0,
+          "locked": 0.0,
+          "total": 8030.0,
+          "value_usdt": 368.577,
+          "price_used": 0.0459,
+          "route": "POLYXUSDT",
+          "weight_pct": 0.10855487860461085
+        },
+        {
+          "asset": "TKO",
+          "free": 5372.0,
+          "locked": 0.0,
+          "total": 5372.0,
+          "value_usdt": 367.982,
+          "price_used": 0.0685,
+          "route": "TKOUSDT",
+          "weight_pct": 0.10837963665307905
+        },
+        {
+          "asset": "ENJ",
+          "free": 15588.0,
+          "locked": 0.0,
+          "total": 15588.0,
+          "value_usdt": 367.72092,
+          "price_used": 0.02359,
+          "route": "ENJUSDT",
+          "weight_pct": 0.1083027422518926
+        },
+        {
+          "asset": "SCR",
+          "free": 6218.0,
+          "locked": 0.0,
+          "total": 6218.0,
+          "value_usdt": 366.86199999999997,
+          "price_used": 0.059,
+          "route": "SCRUSDT",
+          "weight_pct": 0.1080497694501956
+        },
+        {
+          "asset": "AGLD",
+          "free": 1666.0,
+          "locked": 0.0,
+          "total": 1666.0,
+          "value_usdt": 366.52,
+          "price_used": 0.22,
+          "route": "AGLDUSDT",
+          "weight_pct": 0.10794904214360085
+        },
+        {
+          "asset": "ONT",
+          "free": 7552.0,
+          "locked": 0.0,
+          "total": 7552.0,
+          "value_usdt": 366.272,
+          "price_used": 0.0485,
+          "route": "ONTUSDT",
+          "weight_pct": 0.10787600012010523
+        },
+        {
+          "asset": "HIVE",
+          "free": 4791.0,
+          "locked": 0.0,
+          "total": 4791.0,
+          "value_usdt": 366.0324,
+          "price_used": 0.0764,
+          "route": "HIVEUSDT",
+          "weight_pct": 0.10780543210063125
+        },
+        {
+          "asset": "FARM",
+          "free": 25.0,
+          "locked": 0.0,
+          "total": 25.0,
+          "value_usdt": 365.75,
+          "price_used": 14.63,
+          "route": "FARMUSDT",
+          "weight_pct": 0.10772225844161851
+        },
+        {
+          "asset": "XLM",
+          "free": 2108.0,
+          "locked": 0.0,
+          "total": 2108.0,
+          "value_usdt": 365.738,
+          "price_used": 0.1735,
+          "route": "XLMUSDT",
+          "weight_pct": 0.10771872415015903
+        },
+        {
+          "asset": "DEXE",
+          "free": 143.0,
+          "locked": 0.0,
+          "total": 143.0,
+          "value_usdt": 365.508,
+          "price_used": 2.556,
+          "route": "DEXEUSDT",
+          "weight_pct": 0.10765098356385261
+        },
+        {
+          "asset": "ZEN",
+          "free": 53.0,
+          "locked": 0.0,
+          "total": 53.0,
+          "value_usdt": 363.951,
+          "price_used": 6.867,
+          "route": "ZENUSDT",
+          "weight_pct": 0.107192409246987
+        },
+        {
+          "asset": "FORTH",
+          "free": 273.0,
+          "locked": 0.0,
+          "total": 273.0,
+          "value_usdt": 363.636,
+          "price_used": 1.332,
+          "route": "FORTHUSDT",
+          "weight_pct": 0.10709963409617604
+        },
+        {
+          "asset": "LRC",
+          "free": 9251.0,
+          "locked": 0.0,
+          "total": 9251.0,
+          "value_usdt": 363.5643,
+          "price_used": 0.0393,
+          "route": "LRCUSDT",
+          "weight_pct": 0.10707851670470572
+        },
+        {
+          "asset": "BEL",
+          "free": 3471.0,
+          "locked": 0.0,
+          "total": 3471.0,
+          "value_usdt": 363.4137,
+          "price_used": 0.1047,
+          "route": "BELUSDT",
+          "weight_pct": 0.10703416134688945
+        },
+        {
+          "asset": "PHA",
+          "free": 12284.0,
+          "locked": 0.0,
+          "total": 12284.0,
+          "value_usdt": 362.378,
+          "price_used": 0.0295,
+          "route": "PHAUSDT",
+          "weight_pct": 0.10672912254150876
+        },
+        {
+          "asset": "NEO",
+          "free": 124.0,
+          "locked": 0.0,
+          "total": 124.0,
+          "value_usdt": 362.32800000000003,
+          "price_used": 2.922,
+          "route": "NEOUSDT",
+          "weight_pct": 0.10671439632709433
+        },
+        {
+          "asset": "SPK",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 361.89207400000004,
+          "price_used": 0.019619,
+          "route": "SPKUSDT",
+          "weight_pct": 0.10658600553219776
+        },
+        {
+          "asset": "ETC",
+          "free": 38.0,
+          "locked": 0.0,
+          "total": 38.0,
+          "value_usdt": 361.76,
+          "price_used": 9.52,
+          "route": "ETCUSDT",
+          "weight_pct": 0.10654710653134629
+        },
+        {
+          "asset": "RPL",
+          "free": 226.0,
+          "locked": 0.0,
+          "total": 226.0,
+          "value_usdt": 361.6,
+          "price_used": 1.6,
+          "route": "RPLUSDT",
+          "weight_pct": 0.1064999826452201
+        },
+        {
+          "asset": "ALGO",
+          "free": 3597.0,
+          "locked": 0.0,
+          "total": 3597.0,
+          "value_usdt": 361.49850000000004,
+          "price_used": 0.1005,
+          "route": "ALGOUSDT",
+          "weight_pct": 0.1064700884299588
+        },
+        {
+          "asset": "0G",
+          "free": 519.0,
+          "locked": 0.0,
+          "total": 519.0,
+          "value_usdt": 361.224,
+          "price_used": 0.696,
+          "route": "0GUSDT",
+          "weight_pct": 0.1063892415128235
+        },
+        {
+          "asset": "DOLO",
+          "free": 10509.0,
+          "locked": 0.0,
+          "total": 10509.0,
+          "value_usdt": 360.98415,
+          "price_used": 0.03435,
+          "route": "DOLOUSDT",
+          "weight_pct": 0.10631859986227744
+        },
+        {
+          "asset": "LA",
+          "free": 1515.0,
+          "locked": 0.0,
+          "total": 1515.0,
+          "value_usdt": 360.873,
+          "price_used": 0.2382,
+          "route": "LAUSDT",
+          "weight_pct": 0.10628586348763415
+        },
+        {
+          "asset": "BNT",
+          "free": 1152.0,
+          "locked": 0.0,
+          "total": 1152.0,
+          "value_usdt": 360.4608,
+          "price_used": 0.3129,
+          "route": "BNTUSDT",
+          "weight_pct": 0.10616446057600153
+        },
+        {
+          "asset": "ORCA",
+          "free": 418.0,
+          "locked": 0.0,
+          "total": 418.0,
+          "value_usdt": 359.48,
+          "price_used": 0.86,
+          "route": "ORCAUSDT",
+          "weight_pct": 0.10587559115404789
+        },
+        {
+          "asset": "PUNDIX",
+          "free": 2007.0,
+          "locked": 0.0,
+          "total": 2007.0,
+          "value_usdt": 359.0523,
+          "price_used": 0.1789,
+          "route": "PUNDIXUSDT",
+          "weight_pct": 0.10574962311594678
+        },
+        {
+          "asset": "ASTER",
+          "free": 663.0,
+          "locked": 0.0,
+          "total": 663.0,
+          "value_usdt": 358.68300000000005,
+          "price_used": 0.541,
+          "route": "ASTERUSDT",
+          "weight_pct": 0.10564085529628177
+        },
+        {
+          "asset": "METIS",
+          "free": 91.0,
+          "locked": 0.0,
+          "total": 91.0,
+          "value_usdt": 356.71999999999997,
+          "price_used": 3.92,
+          "route": "METISUSDT",
+          "weight_pct": 0.10506270411837088
+        },
+        {
+          "asset": "ACX",
+          "free": 9192.0,
+          "locked": 0.0,
+          "total": 9192.0,
+          "value_usdt": 356.6496,
+          "price_used": 0.0388,
+          "route": "ACXUSDT",
+          "weight_pct": 0.10504196960847535
+        },
+        {
+          "asset": "KERNEL",
+          "free": 6274.0,
+          "locked": 0.0,
+          "total": 6274.0,
+          "value_usdt": 355.7358,
+          "price_used": 0.0567,
+          "route": "KERNELUSDT",
+          "weight_pct": 0.10477283331383708
+        },
+        {
+          "asset": "AVNT",
+          "free": 1488.0,
+          "locked": 0.0,
+          "total": 1488.0,
+          "value_usdt": 355.632,
+          "price_used": 0.239,
+          "route": "AVNTUSDT",
+          "weight_pct": 0.10474226169271271
+        },
+        {
+          "asset": "HIGH",
+          "free": 2155.0,
+          "locked": 0.0,
+          "total": 2155.0,
+          "value_usdt": 355.575,
+          "price_used": 0.165,
+          "route": "HIGHUSDT",
+          "weight_pct": 0.10472547380828023
+        },
+        {
+          "asset": "MASK",
+          "free": 740.0,
+          "locked": 0.0,
+          "total": 740.0,
+          "value_usdt": 355.2,
+          "price_used": 0.48,
+          "route": "MASKUSDT",
+          "weight_pct": 0.10461502720017196
+        },
+        {
+          "asset": "CTSI",
+          "free": 13774.0,
+          "locked": 0.0,
+          "total": 13774.0,
+          "value_usdt": 353.9918,
+          "price_used": 0.0257,
+          "route": "CTSIUSDT",
+          "weight_pct": 0.10425918295506147
+        },
+        {
+          "asset": "HBAR",
+          "free": 3989.0,
+          "locked": 0.0,
+          "total": 3989.0,
+          "value_usdt": 353.62485000000004,
+          "price_used": 0.08865,
+          "route": "HBARUSDT",
+          "weight_pct": 0.1041511072674739
+        },
+        {
+          "asset": "PYTH",
+          "free": 7186.0,
+          "locked": 0.0,
+          "total": 7186.0,
+          "value_usdt": 353.5512,
+          "price_used": 0.0492,
+          "route": "PYTHUSDT",
+          "weight_pct": 0.10412941555364141
+        },
+        {
+          "asset": "XRP",
+          "free": 222.0,
+          "locked": 0.0,
+          "total": 222.0,
+          "value_usdt": 353.2464,
+          "price_used": 1.5912,
+          "route": "XRPUSDT",
+          "weight_pct": 0.104039644550571
+        },
+        {
+          "asset": "ICX",
+          "free": 8386.0,
+          "locked": 0.0,
+          "total": 8386.0,
+          "value_usdt": 353.0506,
+          "price_used": 0.0421,
+          "route": "ICXUSDT",
+          "weight_pct": 0.10398197669492407
+        },
+        {
+          "asset": "OSMO",
+          "free": 8488.0,
+          "locked": 0.0,
+          "total": 8488.0,
+          "value_usdt": 352.252,
+          "price_used": 0.0415,
+          "route": "OSMOUSDT",
+          "weight_pct": 0.10374676959829666
+        },
+        {
+          "asset": "TON",
+          "free": 269.0,
+          "locked": 0.0,
+          "total": 269.0,
+          "value_usdt": 351.85200000000003,
+          "price_used": 1.308,
+          "route": "TONUSDT",
+          "weight_pct": 0.10362895988298117
+        },
+        {
+          "asset": "NIL",
+          "free": 6727.0,
+          "locked": 0.0,
+          "total": 6727.0,
+          "value_usdt": 351.8221,
+          "price_used": 0.0523,
+          "route": "NILUSDT",
+          "weight_pct": 0.10362015360676131
+        },
+        {
+          "asset": "FORM",
+          "free": 1336.0,
+          "locked": 0.0,
+          "total": 1336.0,
+          "value_usdt": 351.6352,
+          "price_used": 0.2632,
+          "route": "FORMUSDT",
+          "weight_pct": 0.10356510701728014
+        },
+        {
+          "asset": "UMA",
+          "free": 637.0,
+          "locked": 0.0,
+          "total": 637.0,
+          "value_usdt": 351.624,
+          "price_used": 0.552,
+          "route": "UMAUSDT",
+          "weight_pct": 0.1035618083452513
+        },
+        {
+          "asset": "ALICE",
+          "free": 2711.0,
+          "locked": 0.0,
+          "total": 2711.0,
+          "value_usdt": 351.3456,
+          "price_used": 0.1296,
+          "route": "ALICEUSDT",
+          "weight_pct": 0.1034798127833917
+        },
+        {
+          "asset": "ZRX",
+          "free": 3431.0,
+          "locked": 0.0,
+          "total": 3431.0,
+          "value_usdt": 350.9913,
+          "price_used": 0.1023,
+          "route": "ZRXUSDT",
+          "weight_pct": 0.103375462828051
+        },
+        {
+          "asset": "STEEM",
+          "free": 6620.0,
+          "locked": 0.0,
+          "total": 6620.0,
+          "value_usdt": 350.19800000000004,
+          "price_used": 0.0529,
+          "route": "STEEMUSDT",
+          "weight_pct": 0.10314181671015152
+        },
+        {
+          "asset": "IO",
+          "free": 2940.0,
+          "locked": 0.0,
+          "total": 2940.0,
+          "value_usdt": 349.85999999999996,
+          "price_used": 0.119,
+          "route": "IOUSDT",
+          "weight_pct": 0.10304226750070988
+        },
+        {
+          "asset": "ME",
+          "free": 2213.0,
+          "locked": 0.0,
+          "total": 2213.0,
+          "value_usdt": 349.4327,
+          "price_used": 0.1579,
+          "route": "MEUSDT",
+          "weight_pct": 0.10291641727232413
+        },
+        {
+          "asset": "GMX",
+          "free": 57.0,
+          "locked": 0.0,
+          "total": 57.0,
+          "value_usdt": 349.40999999999997,
+          "price_used": 6.13,
+          "route": "GMXUSDT",
+          "weight_pct": 0.10290973157097995
+        },
+        {
+          "asset": "CTK",
+          "free": 1617.0,
+          "locked": 0.0,
+          "total": 1617.0,
+          "value_usdt": 348.9486,
+          "price_used": 0.2158,
+          "route": "CTKUSDT",
+          "weight_pct": 0.10277383806436352
+        },
+        {
+          "asset": "EGLD",
+          "free": 77.0,
+          "locked": 0.0,
+          "total": 77.0,
+          "value_usdt": 348.81,
+          "price_used": 4.53,
+          "route": "EGLDUSDT",
+          "weight_pct": 0.1027330169980067
+        },
+        {
+          "asset": "STX",
+          "free": 1392.0,
+          "locked": 0.0,
+          "total": 1392.0,
+          "value_usdt": 348.5568,
+          "price_used": 0.2504,
+          "route": "STXUSDT",
+          "weight_pct": 0.10265844344821198
+        },
+        {
+          "asset": "MLN",
+          "free": 97.0,
+          "locked": 0.0,
+          "total": 97.0,
+          "value_usdt": 348.22999999999996,
+          "price_used": 3.59,
+          "route": "MLNUSDT",
+          "weight_pct": 0.1025621929107992
+        },
+        {
+          "asset": "XVS",
+          "free": 108.0,
+          "locked": 0.0,
+          "total": 108.0,
+          "value_usdt": 347.76000000000005,
+          "price_used": 3.22,
+          "route": "XVSUSDT",
+          "weight_pct": 0.1024237664953035
+        },
+        {
+          "asset": "LTC",
+          "free": 6.0,
+          "locked": 0.0,
+          "total": 6.0,
+          "value_usdt": 347.21999999999997,
+          "price_used": 57.87,
+          "route": "LTCUSDT",
+          "weight_pct": 0.10226472337962753
+        },
+        {
+          "asset": "QTUM",
+          "free": 338.0,
+          "locked": 0.0,
+          "total": 338.0,
+          "value_usdt": 346.788,
+          "price_used": 1.026,
+          "route": "QTUMUSDT",
+          "weight_pct": 0.1021374888870868
+        },
+        {
+          "asset": "ADA",
+          "free": 1218.0,
+          "locked": 0.0,
+          "total": 1218.0,
+          "value_usdt": 346.76460000000003,
+          "price_used": 0.2847,
+          "route": "ADAUSDT",
+          "weight_pct": 0.10213059701874085
+        },
+        {
+          "asset": "CYBER",
+          "free": 628.0,
+          "locked": 0.0,
+          "total": 628.0,
+          "value_usdt": 346.028,
+          "price_used": 0.551,
+          "route": "CYBERUSDT",
+          "weight_pct": 0.10191365042798733
+        },
+        {
+          "asset": "OP",
+          "free": 1553.0,
+          "locked": 0.0,
+          "total": 1553.0,
+          "value_usdt": 345.85310000000004,
+          "price_used": 0.2227,
+          "route": "OPUSDT",
+          "weight_pct": 0.10186213812996563
+        },
+        {
+          "asset": "MAV",
+          "free": 17317.0,
+          "locked": 0.0,
+          "total": 17317.0,
+          "value_usdt": 345.82049,
+          "price_used": 0.01997,
+          "route": "MAVUSDT",
+          "weight_pct": 0.10185253369292453
+        },
+        {
+          "asset": "CELO",
+          "free": 3889.0,
+          "locked": 0.0,
+          "total": 3889.0,
+          "value_usdt": 344.9543,
+          "price_used": 0.0887,
+          "route": "CELOUSDT",
+          "weight_pct": 0.10159741969965168
+        },
+        {
+          "asset": "NFP",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 344.9402,
+          "price_used": 0.0187,
+          "route": "NFPUSDT",
+          "weight_pct": 0.1015932669071868
+        },
+        {
+          "asset": "SHELL",
+          "free": 9461.0,
+          "locked": 0.0,
+          "total": 9461.0,
+          "value_usdt": 344.3804,
+          "price_used": 0.0364,
+          "route": "SHELLUSDT",
+          "weight_pct": 0.10142839221060275
+        },
+        {
+          "asset": "MAGIC",
+          "free": 4997.0,
+          "locked": 0.0,
+          "total": 4997.0,
+          "value_usdt": 344.2933,
+          "price_used": 0.0689,
+          "route": "MAGICUSDT",
+          "weight_pct": 0.10140273914509279
+        },
+        {
+          "asset": "LINK",
+          "free": 36.0,
+          "locked": 0.0,
+          "total": 36.0,
+          "value_usdt": 344.16,
+          "price_used": 9.56,
+          "route": "LINKUSDT",
+          "weight_pct": 0.10136347905746391
+        },
+        {
+          "asset": "PENDLE",
+          "free": 225.0,
+          "locked": 0.0,
+          "total": 225.0,
+          "value_usdt": 343.575,
+          "price_used": 1.527,
+          "route": "PENDLEUSDT",
+          "weight_pct": 0.10119118234881497
+        },
+        {
+          "asset": "DOGE",
+          "free": 3383.0,
+          "locked": 0.0,
+          "total": 3383.0,
+          "value_usdt": 343.54365,
+          "price_used": 0.10155,
+          "route": "DOGEUSDT",
+          "weight_pct": 0.10118194901237712
+        },
+        {
+          "asset": "FLUX",
+          "free": 4383.0,
+          "locked": 0.0,
+          "total": 4383.0,
+          "value_usdt": 343.1889,
+          "price_used": 0.0783,
+          "route": "FLUXUSDT",
+          "weight_pct": 0.10107746652110666
+        },
+        {
+          "asset": "KNC",
+          "free": 2033.0,
+          "locked": 0.0,
+          "total": 2033.0,
+          "value_usdt": 342.56050000000005,
+          "price_used": 0.1685,
+          "route": "KNCUSDT",
+          "weight_pct": 0.10089238745834603
+        },
+        {
+          "asset": "ALPINE",
+          "free": 824.0,
+          "locked": 0.0,
+          "total": 824.0,
+          "value_usdt": 341.96,
+          "price_used": 0.415,
+          "route": "ALPINEUSDT",
+          "weight_pct": 0.10071552562322861
+        },
+        {
+          "asset": "C",
+          "free": 5780.0,
+          "locked": 0.0,
+          "total": 5780.0,
+          "value_usdt": 341.02,
+          "price_used": 0.059,
+          "route": "CUSDT",
+          "weight_pct": 0.10043867279223716
+        },
+        {
+          "asset": "PARTI",
+          "free": 4702.0,
+          "locked": 0.0,
+          "total": 4702.0,
+          "value_usdt": 340.4248,
+          "price_used": 0.0724,
+          "route": "PARTIUSDT",
+          "weight_pct": 0.10026337193584768
+        },
+        {
+          "asset": "KAVA",
+          "free": 5719.0,
+          "locked": 0.0,
+          "total": 5719.0,
+          "value_usdt": 340.28049999999996,
+          "price_used": 0.0595,
+          "route": "KAVAUSDT",
+          "weight_pct": 0.1002208720810476
+        },
+        {
+          "asset": "VANA",
+          "free": 204.0,
+          "locked": 0.0,
+          "total": 204.0,
+          "value_usdt": 340.068,
+          "price_used": 1.667,
+          "route": "VANAUSDT",
+          "weight_pct": 0.10015828566978624
+        },
+        {
+          "asset": "MITO",
+          "free": 7187.0,
+          "locked": 0.0,
+          "total": 7187.0,
+          "value_usdt": 337.93273999999997,
+          "price_used": 0.04702,
+          "route": "MITOUSDT",
+          "weight_pct": 0.09952939973797476
+        },
+        {
+          "asset": "RLC",
+          "free": 701.0,
+          "locked": 0.0,
+          "total": 701.0,
+          "value_usdt": 337.882,
+          "price_used": 0.482,
+          "route": "RLCUSDT",
+          "weight_pct": 0.099514455575587
+        },
+        {
+          "asset": "DOT",
+          "free": 229.0,
+          "locked": 0.0,
+          "total": 229.0,
+          "value_usdt": 336.401,
+          "price_used": 1.469,
+          "route": "DOTUSDT",
+          "weight_pct": 0.09907826510463132
+        },
+        {
+          "asset": "BNSOL",
+          "free": 3.0,
+          "locked": 0.0,
+          "total": 3.0,
+          "value_usdt": 336.29999999999995,
+          "price_used": 112.1,
+          "route": "BNSOLUSDT",
+          "weight_pct": 0.09904851815151414
+        },
+        {
+          "asset": "ACE",
+          "free": 1676.0,
+          "locked": 0.0,
+          "total": 1676.0,
+          "value_usdt": 335.20000000000005,
+          "price_used": 0.2,
+          "route": "ACEUSDT",
+          "weight_pct": 0.09872454143439653
+        },
+        {
+          "asset": "MOVE",
+          "free": 13113.0,
+          "locked": 0.0,
+          "total": 13113.0,
+          "value_usdt": 334.38149999999996,
+          "price_used": 0.0255,
+          "route": "MOVEUSDT",
+          "weight_pct": 0.09848347330443213
+        },
+        {
+          "asset": "GRT",
+          "free": 12146.0,
+          "locked": 0.0,
+          "total": 12146.0,
+          "value_usdt": 334.13646,
+          "price_used": 0.02751,
+          "route": "GRTUSDT",
+          "weight_pct": 0.09841130307282986
+        },
+        {
+          "asset": "LSK",
+          "free": 2403.0,
+          "locked": 0.0,
+          "total": 2403.0,
+          "value_usdt": 334.01700000000005,
+          "price_used": 0.139,
+          "route": "LSKUSDT",
+          "weight_pct": 0.09837611920135089
+        },
+        {
+          "asset": "THETA",
+          "free": 1612.0,
+          "locked": 0.0,
+          "total": 1612.0,
+          "value_usdt": 333.68399999999997,
+          "price_used": 0.207,
+          "route": "THETAUSDT",
+          "weight_pct": 0.09827804261335071
+        },
+        {
+          "asset": "CRV",
+          "free": 1204.0,
+          "locked": 0.0,
+          "total": 1204.0,
+          "value_usdt": 333.38759999999996,
+          "price_used": 0.2769,
+          "route": "CRVUSDT",
+          "weight_pct": 0.09819074561430191
+        },
+        {
+          "asset": "PYR",
+          "free": 969.0,
+          "locked": 0.0,
+          "total": 969.0,
+          "value_usdt": 333.33599999999996,
+          "price_used": 0.344,
+          "route": "PYRUSDT",
+          "weight_pct": 0.09817554816102622
+        },
+        {
+          "asset": "TRB",
+          "free": 22.0,
+          "locked": 0.0,
+          "total": 22.0,
+          "value_usdt": 333.08000000000004,
+          "price_used": 15.14,
+          "route": "TRBUSDT",
+          "weight_pct": 0.09810014994322432
+        },
+        {
+          "asset": "DIA",
+          "free": 1568.0,
+          "locked": 0.0,
+          "total": 1568.0,
+          "value_usdt": 332.57280000000003,
+          "price_used": 0.2121,
+          "route": "DIAUSDT",
+          "weight_pct": 0.09795076722420426
+        },
+        {
+          "asset": "FTT",
+          "free": 928.0,
+          "locked": 0.0,
+          "total": 928.0,
+          "value_usdt": 332.1312,
+          "price_used": 0.3579,
+          "route": "FTTUSDT",
+          "weight_pct": 0.09782070529849592
+        },
+        {
+          "asset": "BMT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 332.02799999999996,
+          "price_used": 0.018,
+          "route": "BMTUSDT",
+          "weight_pct": 0.09779031039194451
+        },
+        {
+          "asset": "HOOK",
+          "free": 12296.0,
+          "locked": 0.0,
+          "total": 12296.0,
+          "value_usdt": 331.992,
+          "price_used": 0.027,
+          "route": "HOOKUSDT",
+          "weight_pct": 0.09777970751756614
+        },
+        {
+          "asset": "LUNA",
+          "free": 5319.0,
+          "locked": 0.0,
+          "total": 5319.0,
+          "value_usdt": 331.9056,
+          "price_used": 0.0624,
+          "route": "LUNAUSDT",
+          "weight_pct": 0.09775426061905798
+        },
+        {
+          "asset": "CFX",
+          "free": 6263.0,
+          "locked": 0.0,
+          "total": 6263.0,
+          "value_usdt": 331.3127,
+          "price_used": 0.0529,
+          "route": "CFXUSDT",
+          "weight_pct": 0.09757963716853156
+        },
+        {
+          "asset": "NEAR",
+          "free": 285.0,
+          "locked": 0.0,
+          "total": 285.0,
+          "value_usdt": 330.885,
+          "price_used": 1.161,
+          "route": "NEARUSDT",
+          "weight_pct": 0.09745366913043045
+        },
+        {
+          "asset": "GNO",
+          "free": 3.0,
+          "locked": 0.0,
+          "total": 3.0,
+          "value_usdt": 330.65999999999997,
+          "price_used": 110.22,
+          "route": "GNOUSDT",
+          "weight_pct": 0.09738740116556546
+        },
+        {
+          "asset": "SNX",
+          "free": 989.0,
+          "locked": 0.0,
+          "total": 989.0,
+          "value_usdt": 330.326,
+          "price_used": 0.334,
+          "route": "SNXUSDT",
+          "weight_pct": 0.09728903005327703
+        },
+        {
+          "asset": "CGPT",
+          "free": 14465.0,
+          "locked": 0.0,
+          "total": 14465.0,
+          "value_usdt": 330.0913,
+          "price_used": 0.02282,
+          "route": "CGPTUSDT",
+          "weight_pct": 0.09721990520281565
+        },
+        {
+          "asset": "AVAX",
+          "free": 34.0,
+          "locked": 0.0,
+          "total": 34.0,
+          "value_usdt": 329.79999999999995,
+          "price_used": 9.7,
+          "route": "AVAXUSDT",
+          "weight_pct": 0.09713411027763712
+        },
+        {
+          "asset": "SEI",
+          "free": 3933.0,
+          "locked": 0.0,
+          "total": 3933.0,
+          "value_usdt": 329.5854,
+          "price_used": 0.0838,
+          "route": "SEIUSDT",
+          "weight_pct": 0.09707090536537036
+        },
+        {
+          "asset": "HFT",
+          "free": 16392.0,
+          "locked": 0.0,
+          "total": 16392.0,
+          "value_usdt": 329.4792,
+          "price_used": 0.0201,
+          "route": "HFTUSDT",
+          "weight_pct": 0.09703962688595409
+        },
+        {
+          "asset": "AEVO",
+          "free": 11758.0,
+          "locked": 0.0,
+          "total": 11758.0,
+          "value_usdt": 329.224,
+          "price_used": 0.028,
+          "route": "AEVOUSDT",
+          "weight_pct": 0.09696446428758279
+        },
+        {
+          "asset": "GTC",
+          "free": 3356.0,
+          "locked": 0.0,
+          "total": 3356.0,
+          "value_usdt": 328.88800000000003,
+          "price_used": 0.098,
+          "route": "GTCUSDT",
+          "weight_pct": 0.09686550412671778
+        },
+        {
+          "asset": "COMP",
+          "free": 18.0,
+          "locked": 0.0,
+          "total": 18.0,
+          "value_usdt": 328.5,
+          "price_used": 18.25,
+          "route": "COMPUSDT",
+          "weight_pct": 0.09675122870286172
+        },
+        {
+          "asset": "BLUR",
+          "free": 15410.0,
+          "locked": 0.0,
+          "total": 15410.0,
+          "value_usdt": 327.9248,
+          "price_used": 0.02128,
+          "route": "BLURUSDT",
+          "weight_pct": 0.09658181833223803
+        },
+        {
+          "asset": "JTO",
+          "free": 1113.0,
+          "locked": 0.0,
+          "total": 1113.0,
+          "value_usdt": 327.222,
+          "price_used": 0.294,
+          "route": "JTOUSDT",
+          "weight_pct": 0.09637482666242868
+        },
+        {
+          "asset": "SUSHI",
+          "free": 1465.0,
+          "locked": 0.0,
+          "total": 1465.0,
+          "value_usdt": 326.695,
+          "price_used": 0.223,
+          "route": "SUSHIUSDT",
+          "weight_pct": 0.09621961236250048
+        },
+        {
+          "asset": "DYDX",
+          "free": 2524.0,
+          "locked": 0.0,
+          "total": 2524.0,
+          "value_usdt": 326.6056,
+          "price_used": 0.1294,
+          "route": "DYDXUSDT",
+          "weight_pct": 0.09619328189112747
+        },
+        {
+          "asset": "MIRA",
+          "free": 3352.0,
+          "locked": 0.0,
+          "total": 3352.0,
+          "value_usdt": 326.4848,
+          "price_used": 0.0974,
+          "route": "MIRAUSDT",
+          "weight_pct": 0.09615770335710219
+        },
+        {
+          "asset": "MMT",
+          "free": 2000.0,
+          "locked": 0.0,
+          "total": 2000.0,
+          "value_usdt": 326.40000000000003,
+          "price_used": 0.1632,
+          "route": "MMTUSDT",
+          "weight_pct": 0.09613272769745532
+        },
+        {
+          "asset": "MBOX",
+          "free": 14891.0,
+          "locked": 0.0,
+          "total": 14891.0,
+          "value_usdt": 326.11289999999997,
+          "price_used": 0.0219,
+          "route": "MBOXUSDT",
+          "weight_pct": 0.0960481697742876
+        },
+        {
+          "asset": "FIL",
+          "free": 321.0,
+          "locked": 0.0,
+          "total": 321.0,
+          "value_usdt": 324.21,
+          "price_used": 1.01,
+          "route": "FILUSDT",
+          "weight_pct": 0.0954877195061029
+        },
+        {
+          "asset": "COW",
+          "free": 2114.0,
+          "locked": 0.0,
+          "total": 2114.0,
+          "value_usdt": 323.8648,
+          "price_used": 0.1532,
+          "route": "COWUSDT",
+          "weight_pct": 0.09538604972178562
+        },
+        {
+          "asset": "API3",
+          "free": 1058.0,
+          "locked": 0.0,
+          "total": 1058.0,
+          "value_usdt": 323.219,
+          "price_used": 0.3055,
+          "route": "API3USDT",
+          "weight_pct": 0.09519584593640872
+        },
+        {
+          "asset": "UNI",
+          "free": 85.0,
+          "locked": 0.0,
+          "total": 85.0,
+          "value_usdt": 322.83,
+          "price_used": 3.798,
+          "route": "UNIUSDT",
+          "weight_pct": 0.0950812759882644
+        },
+        {
+          "asset": "SUN",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 322.62053999999995,
+          "price_used": 0.01749,
+          "route": "SUNUSDT",
+          "weight_pct": 0.09501958493083941
+        },
+        {
+          "asset": "ILV",
+          "free": 80.0,
+          "locked": 0.0,
+          "total": 80.0,
+          "value_usdt": 322.40000000000003,
+          "price_used": 4.03,
+          "route": "ILVUSDT",
+          "weight_pct": 0.09495463054430023
+        },
+        {
+          "asset": "HAEDAL",
+          "free": 10814.0,
+          "locked": 0.0,
+          "total": 10814.0,
+          "value_usdt": 322.2572,
+          "price_used": 0.0298,
+          "route": "HAEDALUSDT",
+          "weight_pct": 0.09491257247593259
+        },
+        {
+          "asset": "SAHARA",
+          "free": 17599.0,
+          "locked": 0.0,
+          "total": 17599.0,
+          "value_usdt": 320.82977,
+          "price_used": 0.01823,
+          "route": "SAHARAUSDT",
+          "weight_pct": 0.09449215967110054
+        },
+        {
+          "asset": "MOVR",
+          "free": 185.0,
+          "locked": 0.0,
+          "total": 185.0,
+          "value_usdt": 320.42,
+          "price_used": 1.732,
+          "route": "MOVRUSDT",
+          "weight_pct": 0.09437147245348845
+        },
+        {
+          "asset": "BAND",
+          "free": 1391.0,
+          "locked": 0.0,
+          "total": 1391.0,
+          "value_usdt": 319.93,
+          "price_used": 0.23,
+          "route": "BANDUSDT",
+          "weight_pct": 0.09422715555222695
+        },
+        {
+          "asset": "OXT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 319.1158,
+          "price_used": 0.0173,
+          "route": "OXTUSDT",
+          "weight_pct": 0.09398735387670222
+        },
+        {
+          "asset": "APE",
+          "free": 2251.0,
+          "locked": 0.0,
+          "total": 2251.0,
+          "value_usdt": 318.9667,
+          "price_used": 0.1417,
+          "route": "APEUSDT",
+          "weight_pct": 0.09394344030531837
+        },
+        {
+          "asset": "KSM",
+          "free": 60.0,
+          "locked": 0.0,
+          "total": 60.0,
+          "value_usdt": 318.59999999999997,
+          "price_used": 5.31,
+          "route": "KSMUSDT",
+          "weight_pct": 0.09383543824880287
+        },
+        {
+          "asset": "CETUS",
+          "free": 17896.0,
+          "locked": 0.0,
+          "total": 17896.0,
+          "value_usdt": 318.54879999999997,
+          "price_used": 0.0178,
+          "route": "CETUSUSDT",
+          "weight_pct": 0.09382035860524249
+        },
+        {
+          "asset": "BIO",
+          "free": 10258.0,
+          "locked": 0.0,
+          "total": 10258.0,
+          "value_usdt": 317.998,
+          "price_used": 0.031,
+          "route": "BIOUSDT",
+          "weight_pct": 0.09365813462725305
+        },
+        {
+          "asset": "WAL",
+          "free": 3545.0,
+          "locked": 0.0,
+          "total": 3545.0,
+          "value_usdt": 317.632,
+          "price_used": 0.0896,
+          "route": "WALUSDT",
+          "weight_pct": 0.09355033873773935
+        },
+        {
+          "asset": "OG",
+          "free": 112.0,
+          "locked": 0.0,
+          "total": 112.0,
+          "value_usdt": 316.40000000000003,
+          "price_used": 2.825,
+          "route": "OGUSDT",
+          "weight_pct": 0.0931874848145676
+        },
+        {
+          "asset": "BICO",
+          "free": 10494.0,
+          "locked": 0.0,
+          "total": 10494.0,
+          "value_usdt": 315.8694,
+          "price_used": 0.0301,
+          "route": "BICOUSDT",
+          "weight_pct": 0.09303121022720157
+        },
+        {
+          "asset": "INJ",
+          "free": 93.0,
+          "locked": 0.0,
+          "total": 93.0,
+          "value_usdt": 315.549,
+          "price_used": 3.393,
+          "route": "INJUSDT",
+          "weight_pct": 0.09293684464523383
+        },
+        {
+          "asset": "LDO",
+          "free": 776.0,
+          "locked": 0.0,
+          "total": 776.0,
+          "value_usdt": 315.44399999999996,
+          "price_used": 0.4065,
+          "route": "LDOUSDT",
+          "weight_pct": 0.09290591959496351
+        },
+        {
+          "asset": "GLMR",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 315.4266,
+          "price_used": 0.0171,
+          "route": "GLMRUSDT",
+          "weight_pct": 0.0929007948723473
+        },
+        {
+          "asset": "APT",
+          "free": 260.0,
+          "locked": 0.0,
+          "total": 260.0,
+          "value_usdt": 315.38,
+          "price_used": 1.213,
+          "route": "APTUSDT",
+          "weight_pct": 0.09288707004051303
+        },
+        {
+          "asset": "ROSE",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 314.31984,
+          "price_used": 0.01704,
+          "route": "ROSEUSDT",
+          "weight_pct": 0.0925748271710408
+        },
+        {
+          "asset": "SUPER",
+          "free": 2189.0,
+          "locked": 0.0,
+          "total": 2189.0,
+          "value_usdt": 313.9026,
+          "price_used": 0.1434,
+          "route": "SUPERUSDT",
+          "weight_pct": 0.09245193985699521
+        },
+        {
+          "asset": "USUAL",
+          "free": 17731.0,
+          "locked": 0.0,
+          "total": 17731.0,
+          "value_usdt": 313.8387,
+          "price_used": 0.0177,
+          "route": "USUALUSDT",
+          "weight_pct": 0.09243311975497356
+        },
+        {
+          "asset": "1INCH",
+          "free": 3130.0,
+          "locked": 0.0,
+          "total": 3130.0,
+          "value_usdt": 313.626,
+          "price_used": 0.1002,
+          "route": "1INCHUSDT",
+          "weight_pct": 0.09237047443885452
+        },
+        {
+          "asset": "IOTA",
+          "free": 4566.0,
+          "locked": 0.0,
+          "total": 4566.0,
+          "value_usdt": 312.31440000000003,
+          "price_used": 0.0684,
+          "route": "IOTAUSDT",
+          "weight_pct": 0.09198417638233498
+        },
+        {
+          "asset": "C98",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 311.7374,
+          "price_used": 0.0169,
+          "route": "C98USDT",
+          "weight_pct": 0.09181423586799235
+        },
+        {
+          "asset": "DEGO",
+          "free": 940.0,
+          "locked": 0.0,
+          "total": 940.0,
+          "value_usdt": 311.14000000000004,
+          "price_used": 0.331,
+          "route": "DEGOUSDT",
+          "weight_pct": 0.09163828705816866
+        },
+        {
+          "asset": "RENDER",
+          "free": 212.0,
+          "locked": 0.0,
+          "total": 212.0,
+          "value_usdt": 310.792,
+          "price_used": 1.466,
+          "route": "RENDERUSDT",
+          "weight_pct": 0.09153579260584414
+        },
+        {
+          "asset": "SAPIEN",
+          "free": 3351.0,
+          "locked": 0.0,
+          "total": 3351.0,
+          "value_usdt": 310.3026,
+          "price_used": 0.0926,
+          "route": "SAPIENUSDT",
+          "weight_pct": 0.09139165241915562
+        },
+        {
+          "asset": "ARB",
+          "free": 2308.0,
+          "locked": 0.0,
+          "total": 2308.0,
+          "value_usdt": 310.1952,
+          "price_used": 0.1344,
+          "route": "ARBUSDT",
+          "weight_pct": 0.0913600205105934
+        },
+        {
+          "asset": "FET",
+          "free": 1733.0,
+          "locked": 0.0,
+          "total": 1733.0,
+          "value_usdt": 309.86039999999997,
+          "price_used": 0.1788,
+          "route": "FETUSDT",
+          "weight_pct": 0.09126141377887431
+        },
+        {
+          "asset": "BANANA",
+          "free": 66.0,
+          "locked": 0.0,
+          "total": 66.0,
+          "value_usdt": 309.54,
+          "price_used": 4.69,
+          "route": "BANANAUSDT",
+          "weight_pct": 0.0911670481969066
+        },
+        {
+          "asset": "IMX",
+          "free": 1754.0,
+          "locked": 0.0,
+          "total": 1754.0,
+          "value_usdt": 308.704,
+          "price_used": 0.176,
+          "route": "IMXUSDT",
+          "weight_pct": 0.09092082589189719
+        },
+        {
+          "asset": "ORDI",
+          "free": 107.0,
+          "locked": 0.0,
+          "total": 107.0,
+          "value_usdt": 307.625,
+          "price_used": 2.875,
+          "route": "ORDIUSDT",
+          "weight_pct": 0.0906030341848336
+        },
+        {
+          "asset": "CHR",
+          "free": 10978.0,
+          "locked": 0.0,
+          "total": 10978.0,
+          "value_usdt": 307.384,
+          "price_used": 0.028,
+          "route": "CHRUSDT",
+          "weight_pct": 0.09053205383135601
+        },
+        {
+          "asset": "ENS",
+          "free": 45.0,
+          "locked": 0.0,
+          "total": 45.0,
+          "value_usdt": 306.90000000000003,
+          "price_used": 6.82,
+          "route": "ENSUSDT",
+          "weight_pct": 0.09038950407582426
+        },
+        {
+          "asset": "AI",
+          "free": 11667.0,
+          "locked": 0.0,
+          "total": 11667.0,
+          "value_usdt": 306.8421,
+          "price_used": 0.0263,
+          "route": "AIUSDT",
+          "weight_pct": 0.09037245111953233
+        },
+        {
+          "asset": "FIDA",
+          "free": 13564.0,
+          "locked": 0.0,
+          "total": 13564.0,
+          "value_usdt": 306.5464,
+          "price_used": 0.0226,
+          "route": "FIDAUSDT",
+          "weight_pct": 0.09028536028748534
+        },
+        {
+          "asset": "SOL",
+          "free": 3.0,
+          "locked": 0.0,
+          "total": 3.0,
+          "value_usdt": 306.24,
+          "price_used": 102.08,
+          "route": "SOLUSDT",
+          "weight_pct": 0.09019511804555366
+        },
+        {
+          "asset": "DODO",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 306.2036,
+          "price_used": 0.0166,
+          "route": "DODOUSDT",
+          "weight_pct": 0.09018439736145994
+        },
+        {
+          "asset": "ZK",
+          "free": 14472.0,
+          "locked": 0.0,
+          "total": 14472.0,
+          "value_usdt": 305.64864,
+          "price_used": 0.02112,
+          "route": "ZKUSDT",
+          "weight_pct": 0.09002094816243121
+        },
+        {
+          "asset": "AIXBT",
+          "free": 12560.0,
+          "locked": 0.0,
+          "total": 12560.0,
+          "value_usdt": 305.20799999999997,
+          "price_used": 0.0243,
+          "route": "AIXBTUSDT",
+          "weight_pct": 0.08989116898003964
+        },
+        {
+          "asset": "AR",
+          "free": 124.0,
+          "locked": 0.0,
+          "total": 124.0,
+          "value_usdt": 305.04,
+          "price_used": 2.46,
+          "route": "ARUSDT",
+          "weight_pct": 0.08984168889960714
+        },
+        {
+          "asset": "LISTA",
+          "free": 2831.0,
+          "locked": 0.0,
+          "total": 2831.0,
+          "value_usdt": 304.61560000000003,
+          "price_used": 0.1076,
+          "route": "LISTAUSDT",
+          "weight_pct": 0.08971669279165738
+        },
+        {
+          "asset": "WLD",
+          "free": 816.0,
+          "locked": 0.0,
+          "total": 816.0,
+          "value_usdt": 304.2864,
+          "price_used": 0.3729,
+          "route": "WLDUSDT",
+          "weight_pct": 0.08961973539595271
+        },
+        {
+          "asset": "KAITO",
+          "free": 906.0,
+          "locked": 0.0,
+          "total": 906.0,
+          "value_usdt": 302.87579999999997,
+          "price_used": 0.3343,
+          "route": "KAITOUSDT",
+          "weight_pct": 0.08920427943489256
+        },
+        {
+          "asset": "ZBT",
+          "free": 3955.0,
+          "locked": 0.0,
+          "total": 3955.0,
+          "value_usdt": 300.9755,
+          "price_used": 0.0761,
+          "route": "ZBTUSDT",
+          "weight_pct": 0.0886445949298574
+        },
+        {
+          "asset": "PORTAL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 300.66979999999995,
+          "price_used": 0.0163,
+          "route": "PORTALUSDT",
+          "weight_pct": 0.08855455885492752
+        },
+        {
+          "asset": "ONDO",
+          "free": 1147.0,
+          "locked": 0.0,
+          "total": 1147.0,
+          "value_usdt": 299.8258,
+          "price_used": 0.2614,
+          "route": "ONDOUSDT",
+          "weight_pct": 0.08830598035561182
+        },
+        {
+          "asset": "STRK",
+          "free": 5592.0,
+          "locked": 0.0,
+          "total": 5592.0,
+          "value_usdt": 299.17199999999997,
+          "price_used": 0.0535,
+          "route": "STRKUSDT",
+          "weight_pct": 0.0881134203759286
+        },
+        {
+          "asset": "RAY",
+          "free": 415.0,
+          "locked": 0.0,
+          "total": 415.0,
+          "value_usdt": 297.14,
+          "price_used": 0.716,
+          "route": "RAYUSDT",
+          "weight_pct": 0.08751494702212582
+        },
+        {
+          "asset": "WOO",
+          "free": 16024.0,
+          "locked": 0.0,
+          "total": 16024.0,
+          "value_usdt": 296.44399999999996,
+          "price_used": 0.0185,
+          "route": "WOOUSDT",
+          "weight_pct": 0.08730995811747683
+        },
+        {
+          "asset": "VIC",
+          "free": 5146.0,
+          "locked": 0.0,
+          "total": 5146.0,
+          "value_usdt": 296.4096,
+          "price_used": 0.0576,
+          "route": "VICUSDT",
+          "weight_pct": 0.0872998264819597
+        },
+        {
+          "asset": "PHB",
+          "free": 1706.0,
+          "locked": 0.0,
+          "total": 1706.0,
+          "value_usdt": 295.138,
+          "price_used": 0.173,
+          "route": "PHBUSDT",
+          "weight_pct": 0.0869253093969717
+        },
+        {
+          "asset": "SUI",
+          "free": 265.0,
+          "locked": 0.0,
+          "total": 265.0,
+          "value_usdt": 294.7065,
+          "price_used": 1.1121,
+          "route": "SUIUSDT",
+          "weight_pct": 0.0867982221665751
+        },
+        {
+          "asset": "LUMIA",
+          "free": 3816.0,
+          "locked": 0.0,
+          "total": 3816.0,
+          "value_usdt": 293.832,
+          "price_used": 0.077,
+          "route": "LUMIAUSDT",
+          "weight_pct": 0.08654066067646657
+        },
+        {
+          "asset": "ETHFI",
+          "free": 644.0,
+          "locked": 0.0,
+          "total": 644.0,
+          "value_usdt": 293.664,
+          "price_used": 0.456,
+          "route": "ETHFIUSDT",
+          "weight_pct": 0.08649118059603404
+        },
+        {
+          "asset": "PNUT",
+          "free": 5520.0,
+          "locked": 0.0,
+          "total": 5520.0,
+          "value_usdt": 293.664,
+          "price_used": 0.0532,
+          "route": "PNUTUSDT",
+          "weight_pct": 0.08649118059603404
+        },
+        {
+          "asset": "WIF",
+          "free": 1239.0,
+          "locked": 0.0,
+          "total": 1239.0,
+          "value_usdt": 293.643,
+          "price_used": 0.237,
+          "route": "WIFUSDT",
+          "weight_pct": 0.08648499558597998
+        },
+        {
+          "asset": "BIGTIME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 292.92247999999995,
+          "price_used": 0.01588,
+          "route": "BIGTIMEUSDT",
+          "weight_pct": 0.08627278494578214
+        },
+        {
+          "asset": "DYM",
+          "free": 6656.0,
+          "locked": 0.0,
+          "total": 6656.0,
+          "value_usdt": 292.864,
+          "price_used": 0.044,
+          "route": "DYMUSDT",
+          "weight_pct": 0.08625556116540302
+        },
+        {
+          "asset": "ZEC",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 292.67,
+          "price_used": 292.67,
+          "route": "ZECUSDT",
+          "weight_pct": 0.08619842345347502
+        },
+        {
+          "asset": "YGG",
+          "free": 6943.0,
+          "locked": 0.0,
+          "total": 6943.0,
+          "value_usdt": 291.606,
+          "price_used": 0.042,
+          "route": "YGGUSDT",
+          "weight_pct": 0.08588504961073576
+        },
+        {
+          "asset": "TIA",
+          "free": 859.0,
+          "locked": 0.0,
+          "total": 859.0,
+          "value_usdt": 290.5997,
+          "price_used": 0.3383,
+          "route": "TIAUSDT",
+          "weight_pct": 0.08558866981943077
+        },
+        {
+          "asset": "STRAX",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 290.15558000000004,
+          "price_used": 0.01573,
+          "route": "STRAXUSDT",
+          "weight_pct": 0.08545786569251597
+        },
+        {
+          "asset": "ARKM",
+          "free": 2314.0,
+          "locked": 0.0,
+          "total": 2314.0,
+          "value_usdt": 289.25,
+          "price_used": 0.125,
+          "route": "ARKMUSDT",
+          "weight_pct": 0.0851911503875274
+        },
+        {
+          "asset": "JOE",
+          "free": 7140.0,
+          "locked": 0.0,
+          "total": 7140.0,
+          "value_usdt": 289.17,
+          "price_used": 0.0405,
+          "route": "JOEUSDT",
+          "weight_pct": 0.08516758844446431
+        },
+        {
+          "asset": "BABY",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 288.31098000000003,
+          "price_used": 0.01563,
+          "route": "BABYUSDT",
+          "weight_pct": 0.0849145861903385
+        },
+        {
+          "asset": "VIRTUAL",
+          "free": 463.0,
+          "locked": 0.0,
+          "total": 463.0,
+          "value_usdt": 287.986,
+          "price_used": 0.622,
+          "route": "VIRTUALUSDT",
+          "weight_pct": 0.0848188716871304
+        },
+        {
+          "asset": "W",
+          "free": 13031.0,
+          "locked": 0.0,
+          "total": 13031.0,
+          "value_usdt": 287.98510000000005,
+          "price_used": 0.0221,
+          "route": "WUSDT",
+          "weight_pct": 0.08481860661527096
+        },
+        {
+          "asset": "EDEN",
+          "free": 7292.0,
+          "locked": 0.0,
+          "total": 7292.0,
+          "value_usdt": 287.3048,
+          "price_used": 0.0394,
+          "route": "EDENUSDT",
+          "weight_pct": 0.0846182417419481
+        },
+        {
+          "asset": "LAYER",
+          "free": 2777.0,
+          "locked": 0.0,
+          "total": 2777.0,
+          "value_usdt": 286.3087,
+          "price_used": 0.1031,
+          "route": "LAYERUSDT",
+          "weight_pct": 0.08432486609838365
+        },
+        {
+          "asset": "KMNO",
+          "free": 8399.0,
+          "locked": 0.0,
+          "total": 8399.0,
+          "value_usdt": 285.64999,
+          "price_used": 0.03401,
+          "route": "KMNOUSDT",
+          "weight_pct": 0.08413086000444495
+        },
+        {
+          "asset": "MUBARAK",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 285.17516,
+          "price_used": 0.01546,
+          "route": "MUBARAKUSDT",
+          "weight_pct": 0.0839910110366368
+        },
+        {
+          "asset": "TREE",
+          "free": 4406.0,
+          "locked": 0.0,
+          "total": 4406.0,
+          "value_usdt": 285.0682,
+          "price_used": 0.0647,
+          "route": "TREEUSDT",
+          "weight_pct": 0.08395950871876141
+        },
+        {
+          "asset": "OM",
+          "free": 6093.0,
+          "locked": 0.0,
+          "total": 6093.0,
+          "value_usdt": 284.5431,
+          "price_used": 0.0467,
+          "route": "OMUSDT",
+          "weight_pct": 0.08380485401498099
+        },
+        {
+          "asset": "TNSR",
+          "free": 6333.0,
+          "locked": 0.0,
+          "total": 6333.0,
+          "value_usdt": 281.8185,
+          "price_used": 0.0445,
+          "route": "TNSRUSDT",
+          "weight_pct": 0.0830023931391094
+        },
+        {
+          "asset": "EIGEN",
+          "free": 1174.0,
+          "locked": 0.0,
+          "total": 1174.0,
+          "value_usdt": 280.586,
+          "price_used": 0.239,
+          "route": "EIGENUSDT",
+          "weight_pct": 0.0826393919537935
+        },
+        {
+          "asset": "SYS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 277.6123,
+          "price_used": 0.01505,
+          "route": "SYSUSDT",
+          "weight_pct": 0.08176356507770917
+        },
+        {
+          "asset": "VELODROME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 276.69,
+          "price_used": 0.015,
+          "route": "VELODROMEUSDT",
+          "weight_pct": 0.08149192532662043
+        },
+        {
+          "asset": "TFUEL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 274.8454,
+          "price_used": 0.0149,
+          "route": "TFUELUSDT",
+          "weight_pct": 0.08094864582444296
+        },
+        {
+          "asset": "S",
+          "free": 5317.0,
+          "locked": 0.0,
+          "total": 5317.0,
+          "value_usdt": 274.3572,
+          "price_used": 0.0516,
+          "route": "SUSDT",
+          "weight_pct": 0.08080485906690038
+        },
+        {
+          "asset": "BAT",
+          "free": 2246.0,
+          "locked": 0.0,
+          "total": 2246.0,
+          "value_usdt": 271.9906,
+          "price_used": 0.1211,
+          "route": "BATUSDT",
+          "weight_pct": 0.08010783788623617
+        },
+        {
+          "asset": "XPL",
+          "free": 2704.0,
+          "locked": 0.0,
+          "total": 2704.0,
+          "value_usdt": 271.4816,
+          "price_used": 0.1004,
+          "route": "XPLUSDT",
+          "weight_pct": 0.0799579250234972
+        },
+        {
+          "asset": "SAGA",
+          "free": 7960.0,
+          "locked": 0.0,
+          "total": 7960.0,
+          "value_usdt": 267.45599999999996,
+          "price_used": 0.0336,
+          "route": "SAGAUSDT",
+          "weight_pct": 0.07877228804856189
+        },
+        {
+          "asset": "ALLO",
+          "free": 4206.0,
+          "locked": 0.0,
+          "total": 4206.0,
+          "value_usdt": 265.8192,
+          "price_used": 0.0632,
+          "route": "ALLOUSDT",
+          "weight_pct": 0.07829021069349086
+        },
+        {
+          "asset": "ACT",
+          "free": 18311.0,
+          "locked": 0.0,
+          "total": 18311.0,
+          "value_usdt": 265.5095,
+          "price_used": 0.0145,
+          "route": "ACTUSDT",
+          "weight_pct": 0.07819899652140781
+        },
+        {
+          "asset": "FLOW",
+          "free": 4976.0,
+          "locked": 0.0,
+          "total": 4976.0,
+          "value_usdt": 263.728,
+          "price_used": 0.053,
+          "route": "FLOWUSDT",
+          "weight_pct": 0.07767430150182136
+        },
+        {
+          "asset": "ENA",
+          "free": 2065.0,
+          "locked": 0.0,
+          "total": 2065.0,
+          "value_usdt": 263.2875,
+          "price_used": 0.1275,
+          "route": "ENAUSDT",
+          "weight_pct": 0.07754456355283017
+        },
+        {
+          "asset": "BB",
+          "free": 7277.0,
+          "locked": 0.0,
+          "total": 7277.0,
+          "value_usdt": 259.0612,
+          "price_used": 0.0356,
+          "route": "BBUSDT",
+          "weight_pct": 0.07629981555323531
+        },
+        {
+          "asset": "SXP",
+          "free": 7148.0,
+          "locked": 0.0,
+          "total": 7148.0,
+          "value_usdt": 257.328,
+          "price_used": 0.036,
+          "route": "SXPUSDT",
+          "weight_pct": 0.0757893460567732
+        },
+        {
+          "asset": "NTRN",
+          "free": 17005.0,
+          "locked": 0.0,
+          "total": 17005.0,
+          "value_usdt": 253.3745,
+          "price_used": 0.0149,
+          "route": "NTRNUSDT",
+          "weight_pct": 0.07462494428302356
+        },
+        {
+          "asset": "GIGGLE",
+          "free": 7.0,
+          "locked": 0.0,
+          "total": 7.0,
+          "value_usdt": 249.33999999999997,
+          "price_used": 35.62,
+          "route": "GIGGLEUSDT",
+          "weight_pct": 0.0734366860419225
+        },
+        {
+          "asset": "ATA",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 243.4872,
+          "price_used": 0.0132,
+          "route": "ATAUSDT",
+          "weight_pct": 0.07171289428742599
+        },
+        {
+          "asset": "AAVE",
+          "free": 2.0,
+          "locked": 0.0,
+          "total": 2.0,
+          "value_usdt": 243.48,
+          "price_used": 121.74,
+          "route": "AAVEUSDT",
+          "weight_pct": 0.0717107737125503
+        },
+        {
+          "asset": "A",
+          "free": 2774.0,
+          "locked": 0.0,
+          "total": 2774.0,
+          "value_usdt": 242.1702,
+          "price_used": 0.0873,
+          "route": "AUSDT",
+          "weight_pct": 0.07132500579974967
+        },
+        {
+          "asset": "EPIC",
+          "free": 608.0,
+          "locked": 0.0,
+          "total": 608.0,
+          "value_usdt": 240.16000000000003,
+          "price_used": 0.395,
+          "route": "EPICUSDT",
+          "weight_pct": 0.07073295307543158
+        },
+        {
+          "asset": "GMT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 235.55542,
+          "price_used": 0.01277,
+          "route": "GMTUSDT",
+          "weight_pct": 0.06937679242806286
+        },
+        {
+          "asset": "COTI",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 235.00204,
+          "price_used": 0.01274,
+          "route": "COTIUSDT",
+          "weight_pct": 0.06921380857740962
+        },
+        {
+          "asset": "COOKIE",
+          "free": 10865.0,
+          "locked": 0.0,
+          "total": 10865.0,
+          "value_usdt": 233.59749999999997,
+          "price_used": 0.0215,
+          "route": "COOKIEUSDT",
+          "weight_pct": 0.0688001374335365
+        },
+        {
+          "asset": "BROCCOLI714",
+          "free": 14887.0,
+          "locked": 0.0,
+          "total": 14887.0,
+          "value_usdt": 218.98777,
+          "price_used": 0.01471,
+          "route": "BROCCOLI714USDT",
+          "weight_pct": 0.06449721710319538
+        },
+        {
+          "asset": "EUL",
+          "free": 150.0,
+          "locked": 0.0,
+          "total": 150.0,
+          "value_usdt": 215.25,
+          "price_used": 1.435,
+          "route": "EULUSDT",
+          "weight_pct": 0.06339635305415825
+        },
+        {
+          "asset": "XAI",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 213.0513,
+          "price_used": 0.01155,
+          "route": "XAIUSDT",
+          "weight_pct": 0.06274878250149774
+        },
+        {
+          "asset": "ARPA",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 212.49792000000002,
+          "price_used": 0.01152,
+          "route": "ARPAUSDT",
+          "weight_pct": 0.0625857986508445
+        },
+        {
+          "asset": "TST",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 210.83777999999998,
+          "price_used": 0.01143,
+          "route": "TSTUSDT",
+          "weight_pct": 0.06209684709888476
+        },
+        {
+          "asset": "KGST",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 210.65331999999998,
+          "price_used": 0.01142,
+          "route": "KGSTUSDT",
+          "weight_pct": 0.062042519148667014
+        },
+        {
+          "asset": "MDT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 209.54656,
+          "price_used": 0.01136,
+          "route": "MDTUSDT",
+          "weight_pct": 0.06171655144736053
+        },
+        {
+          "asset": "PLUME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 206.77965999999998,
+          "price_used": 0.01121,
+          "route": "PLUMEUSDT",
+          "weight_pct": 0.06090163219409433
+        },
+        {
+          "asset": "TUT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 205.85736,
+          "price_used": 0.01116,
+          "route": "TUTUSDT",
+          "weight_pct": 0.0606299924430056
+        },
+        {
+          "asset": "HEMI",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 199.2168,
+          "price_used": 0.0108,
+          "route": "HEMIUSDT",
+          "weight_pct": 0.058674186235166716
+        },
+        {
+          "asset": "D",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 196.44989999999999,
+          "price_used": 0.01065,
+          "route": "DUSDT",
+          "weight_pct": 0.0578592669819005
+        },
+        {
+          "asset": "YB",
+          "free": 1148.0,
+          "locked": 0.0,
+          "total": 1148.0,
+          "value_usdt": 191.94559999999998,
+          "price_used": 0.1672,
+          "route": "YBUSDT",
+          "weight_pct": 0.056532641230161385
+        },
+        {
+          "asset": "TAO",
+          "free": 1.0,
+          "locked": 0.0,
+          "total": 1.0,
+          "value_usdt": 190.4,
+          "price_used": 190.4,
+          "route": "TAOUSDT",
+          "weight_pct": 0.056077424490182264
+        },
+        {
+          "asset": "SOPH",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 183.16878,
+          "price_used": 0.00993,
+          "route": "SOPHUSDT",
+          "weight_pct": 0.05394765456622272
+        },
+        {
+          "asset": "NKN",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 180.7708,
+          "price_used": 0.0098,
+          "route": "NKNUSDT",
+          "weight_pct": 0.05324139121339202
+        },
+        {
+          "asset": "SOLV",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 179.8485,
+          "price_used": 0.00975,
+          "route": "SOLVUSDT",
+          "weight_pct": 0.05296975146230329
+        },
+        {
+          "asset": "UTK",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 178.37282,
+          "price_used": 0.00967,
+          "route": "UTKUSDT",
+          "weight_pct": 0.052535127860561304
+        },
+        {
+          "asset": "FIO",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 173.94577999999998,
+          "price_used": 0.00943,
+          "route": "FIOUSDT",
+          "weight_pct": 0.05123125705533537
+        },
+        {
+          "asset": "DF",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 171.17888,
+          "price_used": 0.00928,
+          "route": "DFUSDT",
+          "weight_pct": 0.050416337802069174
+        },
+        {
+          "asset": "QUICK",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 167.48968,
+          "price_used": 0.00908,
+          "route": "QUICKUSDT",
+          "weight_pct": 0.04932977879771424
+        },
+        {
+          "asset": "ALT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 163.98494,
+          "price_used": 0.00889,
+          "route": "ALTUSDT",
+          "weight_pct": 0.04829754774357704
+        },
+        {
+          "asset": "BREV",
+          "free": 978.0,
+          "locked": 0.0,
+          "total": 978.0,
+          "value_usdt": 155.11079999999998,
+          "price_used": 0.1586,
+          "route": "BREVUSDT",
+          "weight_pct": 0.04568389797590212
+        },
+        {
+          "asset": "ASTR",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 152.73288,
+          "price_used": 0.00828,
+          "route": "ASTRUSDT",
+          "weight_pct": 0.044983542780294476
+        },
+        {
+          "asset": "NOM",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 147.75245999999999,
+          "price_used": 0.00801,
+          "route": "NOMUSDT",
+          "weight_pct": 0.04351668812441531
+        },
+        {
+          "asset": "VET",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 146.09232,
+          "price_used": 0.00792,
+          "route": "VETUSDT",
+          "weight_pct": 0.043027736572455594
+        },
+        {
+          "asset": "ACH",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 144.98556000000002,
+          "price_used": 0.00786,
+          "route": "ACHUSDT",
+          "weight_pct": 0.04270176887114911
+        },
+        {
+          "asset": "SKL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 138.345,
+          "price_used": 0.0075,
+          "route": "SKLUSDT",
+          "weight_pct": 0.040745962663310216
+        },
+        {
+          "asset": "T",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 136.5004,
+          "price_used": 0.0074,
+          "route": "TUSDT",
+          "weight_pct": 0.04020268316113275
+        },
+        {
+          "asset": "IDEX",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 132.62674,
+          "price_used": 0.00719,
+          "route": "IDEXUSDT",
+          "weight_pct": 0.039061796206560064
+        },
+        {
+          "asset": "PEOPLE",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 131.33552,
+          "price_used": 0.00712,
+          "route": "PEOPLEUSDT",
+          "weight_pct": 0.03868150055503583
+        },
+        {
+          "asset": "PENGU",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 131.224844,
+          "price_used": 0.007114,
+          "route": "PENGUUSDT",
+          "weight_pct": 0.03864890378490518
+        },
+        {
+          "asset": "RDNT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 130.78214,
+          "price_used": 0.00709,
+          "route": "RDNTUSDT",
+          "weight_pct": 0.03851851670438259
+        },
+        {
+          "asset": "WAXP",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 129.122,
+          "price_used": 0.007,
+          "route": "WAXPUSDT",
+          "weight_pct": 0.038029565152422874
+        },
+        {
+          "asset": "TRU",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 121.7436,
+          "price_used": 0.0066,
+          "route": "TRUUSDT",
+          "weight_pct": 0.03585644714371299
+        },
+        {
+          "asset": "GPS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 117.31656000000001,
+          "price_used": 0.00636,
+          "route": "GPSUSDT",
+          "weight_pct": 0.034552576338487066
+        },
+        {
+          "asset": "ACA",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 116.2098,
+          "price_used": 0.0063,
+          "route": "ACAUSDT",
+          "weight_pct": 0.034226608637180585
+        },
+        {
+          "asset": "IOTX",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 115.10304,
+          "price_used": 0.00624,
+          "route": "IOTXUSDT",
+          "weight_pct": 0.033900640935874096
+        },
+        {
+          "asset": "VANRY",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 114.3652,
+          "price_used": 0.0062,
+          "route": "VANRYUSDT",
+          "weight_pct": 0.03368332913500311
+        },
+        {
+          "asset": "PIXEL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 113.62736,
+          "price_used": 0.00616,
+          "route": "PIXELUSDT",
+          "weight_pct": 0.033466017334132125
+        },
+        {
+          "asset": "RVN",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 107.17126,
+          "price_used": 0.00581,
+          "route": "RVNUSDT",
+          "weight_pct": 0.03156453907651098
+        },
+        {
+          "asset": "PROM",
+          "free": 69.0,
+          "locked": 0.0,
+          "total": 69.0,
+          "value_usdt": 101.706,
+          "price_used": 1.474,
+          "route": "PROMUSDT",
+          "weight_pct": 0.029954887264697885
+        },
+        {
+          "asset": "JASMY",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 101.63746,
+          "price_used": 0.00551,
+          "route": "JASMYUSDT",
+          "weight_pct": 0.029934700569978573
+        },
+        {
+          "asset": "ANIME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 100.34624000000001,
+          "price_used": 0.00544,
+          "route": "ANIMEUSDT",
+          "weight_pct": 0.029554404918454343
+        },
+        {
+          "asset": "F",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 97.57934,
+          "price_used": 0.00529,
+          "route": "FUSDT",
+          "weight_pct": 0.02873948566518814
+        },
+        {
+          "asset": "XVG",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 97.09974399999999,
+          "price_used": 0.005264,
+          "route": "XVGUSDT",
+          "weight_pct": 0.028598232994621994
+        },
+        {
+          "asset": "TOWNS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 95.91919999999999,
+          "price_used": 0.0052,
+          "route": "TOWNSUSDT",
+          "weight_pct": 0.028250534113228417
+        },
+        {
+          "asset": "USTC",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 93.89014,
+          "price_used": 0.00509,
+          "route": "USTCUSDT",
+          "weight_pct": 0.027652926660833202
+        },
+        {
+          "asset": "ANKR",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 90.56986,
+          "price_used": 0.00491,
+          "route": "ANKRUSDT",
+          "weight_pct": 0.026675023556913754
+        },
+        {
+          "asset": "DGB",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 89.4631,
+          "price_used": 0.00485,
+          "route": "DGBUSDT",
+          "weight_pct": 0.026349055855607272
+        },
+        {
+          "asset": "GALA",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 81.90024000000001,
+          "price_used": 0.00444,
+          "route": "GALAUSDT",
+          "weight_pct": 0.02412160989667965
+        },
+        {
+          "asset": "LINEA",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 81.71578,
+          "price_used": 0.00443,
+          "route": "LINEAUSDT",
+          "weight_pct": 0.0240672819464619
+        },
+        {
+          "asset": "G",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 72.12386000000001,
+          "price_used": 0.00391,
+          "route": "GUSDT",
+          "weight_pct": 0.02124222853513906
+        },
+        {
+          "asset": "ZIL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 70.64818,
+          "price_used": 0.00383,
+          "route": "ZILUSDT",
+          "weight_pct": 0.020807604933397082
+        },
+        {
+          "asset": "REZ",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 67.14344,
+          "price_used": 0.00364,
+          "route": "REZUSDT",
+          "weight_pct": 0.01977537387925989
+        },
+        {
+          "asset": "QKC",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 66.940534,
+          "price_used": 0.003629,
+          "route": "QKCUSDT",
+          "weight_pct": 0.01971561313402037
+        },
+        {
+          "asset": "BANANAS31",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 62.43971,
+          "price_used": 0.003385,
+          "route": "BANANAS31USDT",
+          "weight_pct": 0.018390011148707343
+        },
+        {
+          "asset": "DATA",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 62.16302,
+          "price_used": 0.00337,
+          "route": "DATAUSDT",
+          "weight_pct": 0.018308519223380726
+        },
+        {
+          "asset": "ONE",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 51.27988,
+          "price_used": 0.00278,
+          "route": "ONEUSDT",
+          "weight_pct": 0.015103170160533653
+        },
+        {
+          "asset": "CELR",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 51.169204,
+          "price_used": 0.002774,
+          "route": "CELRUSDT",
+          "weight_pct": 0.015070573390403005
+        },
+        {
+          "asset": "POND",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 50.910959999999996,
+          "price_used": 0.00276,
+          "route": "PONDUSDT",
+          "weight_pct": 0.014994514260098157
+        },
+        {
+          "asset": "PUMP",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 46.594596,
+          "price_used": 0.002526,
+          "route": "PUMPUSDT",
+          "weight_pct": 0.013723240225002882
+        },
+        {
+          "asset": "QI",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 45.1927,
+          "price_used": 0.00245,
+          "route": "QIUSDT",
+          "weight_pct": 0.013310347803348005
+        },
+        {
+          "asset": "BEAMX",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 44.749996,
+          "price_used": 0.002426,
+          "route": "BEAMXUSDT",
+          "weight_pct": 0.013179960722825413
+        },
+        {
+          "asset": "1000CAT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 36.15416,
+          "price_used": 0.00196,
+          "route": "1000CATUSDT",
+          "weight_pct": 0.010648278242678402
+        },
+        {
+          "asset": "CKB",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 34.752264000000004,
+          "price_used": 0.001884,
+          "route": "CKBUSDT",
+          "weight_pct": 0.010235385821023527
+        },
+        {
+          "asset": "TLM",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 33.645504,
+          "price_used": 0.001824,
+          "route": "TLMUSDT",
+          "weight_pct": 0.009909418119717045
+        },
+        {
+          "asset": "RSR",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 31.782458,
+          "price_used": 0.001723,
+          "route": "RSRUSDT",
+          "weight_pct": 0.0093607058225178
+        },
+        {
+          "asset": "AMP",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 28.369948,
+          "price_used": 0.001538,
+          "route": "AMPUSDT",
+          "weight_pct": 0.008355638743489482
+        },
+        {
+          "asset": "IOST",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 24.514734,
+          "price_used": 0.001329,
+          "route": "IOSTUSDT",
+          "weight_pct": 0.007220184583938571
+        },
+        {
+          "asset": "SC",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 24.293382,
+          "price_used": 0.001317,
+          "route": "SCUSDT",
+          "weight_pct": 0.007154991043677274
+        },
+        {
+          "asset": "IQ",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 23.813786,
+          "price_used": 0.001291,
+          "route": "IQUSDT",
+          "weight_pct": 0.0070137383731111325
+        },
+        {
+          "asset": "TURBO",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 21.323576,
+          "price_used": 0.001156,
+          "route": "TURBOUSDT",
+          "weight_pct": 0.006280311045171548
+        },
+        {
+          "asset": "FUN",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 20.548844,
+          "price_used": 0.001114,
+          "route": "FUNUSDT",
+          "weight_pct": 0.00605213365425701
+        },
+        {
+          "asset": "A2Z",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 19.663436,
+          "price_used": 0.001066,
+          "route": "A2ZUSDT",
+          "weight_pct": 0.005791359493211826
+        },
+        {
+          "asset": "COS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 19.276069999999997,
+          "price_used": 0.001045,
+          "route": "COSUSDT",
+          "weight_pct": 0.005677270797754556
+        },
+        {
+          "asset": "MBL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 18.962488,
+          "price_used": 0.001028,
+          "route": "MBLUSDT",
+          "weight_pct": 0.005584913282384387
+        },
+        {
+          "asset": "MEME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 15.088828000000001,
+          "price_used": 0.000818,
+          "route": "MEMEUSDT",
+          "weight_pct": 0.004444026327811702
+        },
+        {
+          "asset": "1000CHEEMS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 13.336458,
+          "price_used": 0.000723,
+          "route": "1000CHEEMSUSDT",
+          "weight_pct": 0.003927910800743105
+        },
+        {
+          "asset": "SLP",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 12.783078000000001,
+          "price_used": 0.000693,
+          "route": "SLPUSDT",
+          "weight_pct": 0.0037649269500898645
+        },
+        {
+          "asset": "VTHO",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 11.399628,
+          "price_used": 0.000618,
+          "route": "VTHOUSDT",
+          "weight_pct": 0.0033574673234567616
+        },
+        {
+          "asset": "1MBABYDOGE",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 8.5515656,
+          "price_used": 0.0004636,
+          "route": "1MBABYDOGEUSDT",
+          "weight_pct": 0.002518643772094749
+        },
+        {
+          "asset": "BOME",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 8.48516,
+          "price_used": 0.00046,
+          "route": "BOMEUSDT",
+          "weight_pct": 0.0024990857100163602
+        },
+        {
+          "asset": "NOT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 7.396846,
+          "price_used": 0.000401,
+          "route": "NOTUSDT",
+          "weight_pct": 0.002178550803731653
+        },
+        {
+          "asset": "HOT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 7.359954,
+          "price_used": 0.000399,
+          "route": "HOTUSDT",
+          "weight_pct": 0.002167685213688103
+        },
+        {
+          "asset": "SPELL",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 3.7740516000000004,
+          "price_used": 0.0002046,
+          "route": "SPELLUSDT",
+          "weight_pct": 0.0011115498614551029
+        },
+        {
+          "asset": "HMSTR",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 3.2132932000000003,
+          "price_used": 0.0001742,
+          "route": "HMSTRUSDT",
+          "weight_pct": 0.000946392892793152
+        },
+        {
+          "asset": "DENT",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 2.822238,
+          "price_used": 0.000153,
+          "route": "DENTUSDT",
+          "weight_pct": 0.0008312176383315285
+        },
+        {
+          "asset": "NEIRO",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 1.5245619000000001,
+          "price_used": 8.265e-05,
+          "route": "NEIROUSDT",
+          "weight_pct": 0.0004490205085496786
+        },
+        {
+          "asset": "LUNC",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.6050287999999999,
+          "price_used": 3.28e-05,
+          "route": "LUNCUSDT",
+          "weight_pct": 0.00017819567671421
+        },
+        {
+          "asset": "FLOKI",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.5946990400000001,
+          "price_used": 3.224e-05,
+          "route": "FLOKIUSDT",
+          "weight_pct": 0.0001751533115020162
+        },
+        {
+          "asset": "DOGS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.534934,
+          "price_used": 2.9e-05,
+          "route": "DOGSUSDT",
+          "weight_pct": 0.00015755105563146617
+        },
+        {
+          "asset": "WIN",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.43089856,
+          "price_used": 2.336e-05,
+          "route": "WINUSDT",
+          "weight_pct": 0.00012691009170865688
+        },
+        {
+          "asset": "1000SATS",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.21508036,
+          "price_used": 1.166e-05,
+          "route": "1000SATSUSDT",
+          "weight_pct": 6.334638995389295e-05
+        },
+        {
+          "asset": "XEC",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.15734438,
+          "price_used": 8.53e-06,
+          "route": "XECUSDT",
+          "weight_pct": 4.634174153573816e-05
+        },
+        {
+          "asset": "BONK",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.12506388000000002,
+          "price_used": 6.78e-06,
+          "route": "BONKUSDT",
+          "weight_pct": 3.683435024763244e-05
+        },
+        {
+          "asset": "SHIB",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.1189767,
+          "price_used": 6.45e-06,
+          "route": "SHIBUSDT",
+          "weight_pct": 3.504152789044679e-05
+        },
+        {
+          "asset": "PEPE",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.08429822000000001,
+          "price_used": 4.57e-06,
+          "route": "PEPEUSDT",
+          "weight_pct": 2.4827873249510363e-05
+        },
+        {
+          "asset": "BTTC",
+          "free": 18446.0,
+          "locked": 0.0,
+          "total": 18446.0,
+          "value_usdt": 0.00682502,
+          "price_used": 3.7e-07,
+          "route": "BTTCUSDT",
+          "weight_pct": 2.0101341580566373e-06
+        }
+      ],
+      "unpriced": [
+        {
+          "asset": "\u8fd9\u662f\u6d4b\u8bd5\u5e01",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "456",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "TRY",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "ZAR",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "UAH",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "DAI",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "BRL",
+          "free": 97.0,
+          "locked": 0.0,
+          "total": 97.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "PLN",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "ARS",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "JPY",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "MXN",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "COP",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "RON",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "CZK",
+          "free": 18466.0,
+          "locked": 0.0,
+          "total": 18466.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "USD",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "reason": "no price route"
+        },
+        {
+          "asset": "IDR",
+          "free": 10000.0,
+          "locked": 0.0,
+          "total": 10000.0,
+          "reason": "no price route"
+        }
+      ]
+    }
+  },
+  "trades": [],
+  "stats": {
+    "mode": "BINANCE_TESTNET",
+    "total_usdt": 339530.57176036004
+  },
+  "params": {
+    "mode": "BINANCE_TESTNET",
+    "symbol": "BTCUSDT",
+    "limit": 400,
+    "position_pct": 0.2,
+    "sl_pct": 0.008,
+    "tp_pct": 0.012,
+    "fee_rate": 0.001,
+    "allow_long": true,
+    "allow_short": true
+  },
+  "orders": [
+    {
+      "time": "2026-01-31T19:31:08.831252",
+      "mode": "BINANCE_TESTNET",
+      "action": "BUY",
+      "symbol": "BTCUSDT",
+      "quote_amount": 10.0,
+      "response": {
+        "symbol": "BTCUSDT",
+        "orderId": 4531489,
+        "orderListId": -1,
+        "clientOrderId": "x-HNA2TXFJb29328011f6956740f2533",
+        "transactTime": 1769884268639,
+        "price": "0.00000000",
+        "origQty": "0.00012000",
+        "executedQty": "0.00012000",
+        "origQuoteOrderQty": "10.00000000",
+        "cummulativeQuoteQty": "9.44742720",
+        "status": "FILLED",
+        "timeInForce": "GTC",
+        "type": "MARKET",
+        "side": "BUY",
+        "workingTime": 1769884268639,
+        "fills": [
+          {
+            "price": "78728.56000000",
+            "qty": "0.00012000",
+            "commission": "0.00000000",
+            "commissionAsset": "BTC",
+            "tradeId": 1193654
+          }
+        ],
+        "selfTradePreventionMode": "EXPIRE_MAKER"
+      }
+    },
+    {
+      "time": "2026-01-31T20:01:21.014894",
+      "mode": "BINANCE_TESTNET",
+      "action": "BUY",
+      "symbol": "BTCUSDT",
+      "quote_amount": 10.0,
+      "response": {
+        "symbol": "BTCUSDT",
+        "orderId": 4536289,
+        "orderListId": -1,
+        "clientOrderId": "x-HNA2TXFJ6f39e68a16718b2965848f",
+        "transactTime": 1769886080797,
+        "price": "0.00000000",
+        "origQty": "0.00012000",
+        "executedQty": "0.00012000",
+        "origQuoteOrderQty": "10.00000000",
+        "cummulativeQuoteQty": "9.37950360",
+        "status": "FILLED",
+        "timeInForce": "GTC",
+        "type": "MARKET",
+        "side": "BUY",
+        "workingTime": 1769886080797,
+        "fills": [
+          {
+            "price": "78162.53000000",
+            "qty": "0.00012000",
+            "commission": "0.00000000",
+            "commissionAsset": "BTC",
+            "tradeId": 1195770
+          }
+        ],
+        "selfTradePreventionMode": "EXPIRE_MAKER"
+      }
+    },
+    {
+      "time": "2026-01-31T20:01:24.101216",
+      "mode": "BINANCE_TESTNET",
+      "action": "BUY",
+      "symbol": "BTCUSDT",
+      "quote_amount": 10.0,
+      "response": {
+        "symbol": "BTCUSDT",
+        "orderId": 4536292,
+        "orderListId": -1,
+        "clientOrderId": "x-HNA2TXFJ77b1995f9081f08a233a8a",
+        "transactTime": 1769886083873,
+        "price": "0.00000000",
+        "origQty": "0.00012000",
+        "executedQty": "0.00012000",
+        "origQuoteOrderQty": "10.00000000",
+        "cummulativeQuoteQty": "9.37950360",
+        "status": "FILLED",
+        "timeInForce": "GTC",
+        "type": "MARKET",
+        "side": "BUY",
+        "workingTime": 1769886083873,
+        "fills": [
+          {
+            "price": "78162.53000000",
+            "qty": "0.00012000",
+            "commission": "0.00000000",
+            "commissionAsset": "BTC",
+            "tradeId": 1195772
+          }
+        ],
+        "selfTradePreventionMode": "EXPIRE_MAKER"
+      }
+    },
+    {
+      "time": "2026-01-31T20:01:56.159729",
+      "mode": "BINANCE_TESTNET",
+      "action": "SELL",
+      "symbol": "BTCUSDT",
+      "quote_amount": 98.0,
+      "response": {
+        "symbol": "BTCUSDT",
+        "orderId": 4536361,
+        "orderListId": -1,
+        "clientOrderId": "x-HNA2TXFJ1766f0d2696bee3d13e04",
+        "transactTime": 1769886115935,
+        "price": "0.00000000",
+        "origQty": "0.00125000",
+        "executedQty": "0.00125000",
+        "origQuoteOrderQty": "0.00000000",
+        "cummulativeQuoteQty": "97.24957500",
+        "status": "FILLED",
+        "timeInForce": "GTC",
+        "type": "MARKET",
+        "side": "SELL",
+        "workingTime": 1769886115935,
+        "fills": [
+          {
+            "price": "77799.66000000",
+            "qty": "0.00125000",
+            "commission": "0.00000000",
+            "commissionAsset": "USDT",
+            "tradeId": 1195821
+          }
+        ],
+        "selfTradePreventionMode": "EXPIRE_MAKER"
+      }
+    }
+  ]
+}

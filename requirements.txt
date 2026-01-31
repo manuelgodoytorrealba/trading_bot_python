@@ -1,3 +1,6 @@
 python-binance
 pandas
 python-dotenv
+rich
+streamlit
+plotly
